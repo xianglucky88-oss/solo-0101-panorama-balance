@@ -1,0 +1,480 @@
+{
+  "name": "拼幕校光",
+  "project_shape": "frontend",
+  "modules": [
+    {
+      "id": "allocation",
+      "paths": [
+        "domain/allocation.js"
+      ],
+      "responsibility": "提供 distribute 的领域规则或数据。",
+      "consumers": [
+        "domain/wall-grid.js"
+      ]
+    },
+    {
+      "id": "bitmap",
+      "paths": [
+        "domain/bitmap.js"
+      ],
+      "responsibility": "提供 encodeBmp 的领域规则或数据。",
+      "consumers": [
+        "ui/product.js",
+        "tools/workflow.js"
+      ]
+    },
+    {
+      "id": "compose",
+      "paths": [
+        "domain/compose.js"
+      ],
+      "responsibility": "提供 sampleComposition 的领域规则或数据。",
+      "consumers": [
+        "domain/simulate.js",
+        "domain/inspect.js"
+      ]
+    },
+    {
+      "id": "demo",
+      "paths": [
+        "domain/demo.js"
+      ],
+      "responsibility": "提供 demo 的领域规则或数据。",
+      "consumers": [
+        "ui/product.js",
+        "tools/workflow.js"
+      ]
+    },
+    {
+      "id": "edge-weight",
+      "paths": [
+        "domain/edge-weight.js"
+      ],
+      "responsibility": "提供 edgeWeight 的领域规则或数据。",
+      "consumers": [
+        "domain/allocation.js"
+      ]
+    },
+    {
+      "id": "engine",
+      "paths": [
+        "domain/engine.js"
+      ],
+      "responsibility": "提供 calibrate 的领域规则或数据。",
+      "consumers": [
+        "ui/product.js",
+        "tools/workflow.js"
+      ]
+    },
+    {
+      "id": "footprint",
+      "paths": [
+        "domain/footprint.js"
+      ],
+      "responsibility": "提供 footprint 的领域规则或数据。",
+      "consumers": [
+        "domain/compose.js",
+        "domain/wall-grid.js"
+      ]
+    },
+    {
+      "id": "inspect",
+      "paths": [
+        "domain/inspect.js"
+      ],
+      "responsibility": "提供 inspect 的领域规则或数据。",
+      "consumers": [
+        "ui/probe.js",
+        "tools/workflow.js"
+      ]
+    },
+    {
+      "id": "panel-lookup",
+      "paths": [
+        "domain/panel-lookup.js"
+      ],
+      "responsibility": "提供 devicePixel 的领域规则或数据。",
+      "consumers": [
+        "domain/compose.js"
+      ]
+    },
+    {
+      "id": "panel",
+      "paths": [
+        "domain/panel.js"
+      ],
+      "responsibility": "提供 bakePanel 的领域规则或数据。",
+      "consumers": [
+        "domain/engine.js"
+      ]
+    },
+    {
+      "id": "projector",
+      "paths": [
+        "domain/projector.js"
+      ],
+      "responsibility": "提供 projectors 的领域规则或数据。",
+      "consumers": [
+        "domain/engine.js"
+      ]
+    },
+    {
+      "id": "raster",
+      "paths": [
+        "domain/raster.js"
+      ],
+      "responsibility": "提供 raster 的领域规则或数据。",
+      "consumers": [
+        "domain/target.js"
+      ]
+    },
+    {
+      "id": "residual",
+      "paths": [
+        "domain/residual.js"
+      ],
+      "responsibility": "提供 residual 的领域规则或数据。",
+      "consumers": [
+        "domain/engine.js"
+      ]
+    },
+    {
+      "id": "screen",
+      "paths": [
+        "domain/screen.js"
+      ],
+      "responsibility": "提供 screen 的领域规则或数据。",
+      "consumers": [
+        "domain/engine.js"
+      ]
+    },
+    {
+      "id": "simulate",
+      "paths": [
+        "domain/simulate.js"
+      ],
+      "responsibility": "提供 simulate 的领域规则或数据。",
+      "consumers": [
+        "domain/engine.js"
+      ]
+    },
+    {
+      "id": "target",
+      "paths": [
+        "domain/target.js"
+      ],
+      "responsibility": "提供 target 的领域规则或数据。",
+      "consumers": [
+        "domain/engine.js"
+      ]
+    },
+    {
+      "id": "transfer",
+      "paths": [
+        "domain/transfer.js"
+      ],
+      "responsibility": "提供 linear、visible、drive、emission 的领域规则或数据。",
+      "consumers": [
+        "domain/simulate.js",
+        "domain/compose.js",
+        "domain/wall-grid.js",
+        "domain/target.js"
+      ]
+    },
+    {
+      "id": "transform",
+      "paths": [
+        "domain/transform.js"
+      ],
+      "responsibility": "提供 transform、wallPoint、devicePoint 的领域规则或数据。",
+      "consumers": [
+        "domain/footprint.js",
+        "domain/panel.js",
+        "domain/projector.js"
+      ]
+    },
+    {
+      "id": "view",
+      "paths": [
+        "domain/view.js"
+      ],
+      "responsibility": "提供 view 的领域规则或数据。",
+      "consumers": [
+        "ui/product.js",
+        "tools/workflow.js"
+      ]
+    },
+    {
+      "id": "wall-grid",
+      "paths": [
+        "domain/wall-grid.js"
+      ],
+      "responsibility": "提供 planGrid 的领域规则或数据。",
+      "consumers": [
+        "domain/engine.js"
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "id": "load",
+      "name": "导入目标及设备",
+      "entry": "ui/product.js 与 tools/workflow.js",
+      "module_ids": [
+        "engine",
+        "screen",
+        "target",
+        "projector"
+      ],
+      "steps": [
+        "使用示例输入进入 engine 的处理流程",
+        "由 screen、target、projector 生成或检查业务结果"
+      ],
+      "success": "接受样例两台光机，拒绝长度不符的目标 RGB。",
+      "failure": "运行该样例命令时，上述结果无法成立并触发断言失败。",
+      "verification": "npm run check -- load"
+    },
+    {
+      "id": "projection",
+      "name": "安装投影",
+      "entry": "ui/product.js 与 tools/workflow.js",
+      "module_ids": [
+        "projector",
+        "transform",
+        "footprint",
+        "inspect"
+      ],
+      "steps": [
+        "使用示例输入进入 projector 的处理流程",
+        "由 transform、footprint、inspect 生成或检查业务结果"
+      ],
+      "success": "退化仿射无法标定，样例接边探针能查到两台设备。",
+      "failure": "运行该样例命令时，上述结果无法成立并触发断言失败。",
+      "verification": "npm run check -- projection"
+    },
+    {
+      "id": "solo",
+      "name": "独立覆盖",
+      "entry": "ui/product.js 与 tools/workflow.js",
+      "module_ids": [
+        "inspect",
+        "compose",
+        "panel-lookup"
+      ],
+      "steps": [
+        "使用示例输入进入 inspect 的处理流程",
+        "由 compose、panel-lookup 生成或检查业务结果"
+      ],
+      "success": "靠外探针只能收到一台光机。",
+      "failure": "运行该样例命令时，上述结果无法成立并触发断言失败。",
+      "verification": "npm run check -- solo"
+    },
+    {
+      "id": "overlap",
+      "name": "重叠光分配",
+      "entry": "ui/product.js 与 tools/workflow.js",
+      "module_ids": [
+        "wall-grid",
+        "allocation",
+        "compose",
+        "inspect"
+      ],
+      "steps": [
+        "使用示例输入进入 wall-grid 的处理流程",
+        "由 allocation、compose、inspect 生成或检查业务结果"
+      ],
+      "success": "接边样点两台光相加，各通道与目标差小于 0.06。",
+      "failure": "运行该样例命令时，上述结果无法成立并触发断言失败。",
+      "verification": "npm run check -- overlap"
+    },
+    {
+      "id": "blackout",
+      "name": "叠加黑位",
+      "entry": "ui/product.js 与 tools/workflow.js",
+      "module_ids": [
+        "transfer",
+        "compose",
+        "inspect"
+      ],
+      "steps": [
+        "使用示例输入进入 transfer 的处理流程",
+        "由 compose、inspect 生成或检查业务结果"
+      ],
+      "success": "黑目标无法消去设备黑位，样例重叠探针仍有 0.043 的线性光。",
+      "failure": "运行该样例命令时，上述结果无法成立并触发断言失败。",
+      "verification": "npm run check -- blackout"
+    },
+    {
+      "id": "limit",
+      "name": "设备亮度上限",
+      "entry": "ui/product.js 与 tools/workflow.js",
+      "module_ids": [
+        "projector",
+        "allocation",
+        "compose",
+        "inspect"
+      ],
+      "steps": [
+        "使用示例输入进入 projector 的处理流程",
+        "由 allocation、compose、inspect 生成或检查业务结果"
+      ],
+      "success": "单设备区域的白目标受设备上限约束。",
+      "failure": "运行该样例命令时，上述结果无法成立并触发断言失败。",
+      "verification": "npm run check -- limit"
+    },
+    {
+      "id": "gaps",
+      "name": "未覆盖区",
+      "entry": "ui/product.js 与 tools/workflow.js",
+      "module_ids": [
+        "footprint",
+        "simulate",
+        "residual",
+        "inspect"
+      ],
+      "steps": [
+        "使用示例输入进入 footprint 的处理流程",
+        "由 simulate、residual、inspect 生成或检查业务结果"
+      ],
+      "success": "撤掉一台设备后报告未覆盖像素，右侧外区没有光源。",
+      "failure": "运行该样例命令时，上述结果无法成立并触发断言失败。",
+      "verification": "npm run check -- gaps"
+    },
+    {
+      "id": "residual",
+      "name": "合成误差汇总",
+      "entry": "ui/product.js 与 tools/workflow.js",
+      "module_ids": [
+        "target",
+        "simulate",
+        "residual",
+        "view"
+      ],
+      "steps": [
+        "使用示例输入进入 target 的处理流程",
+        "由 simulate、residual、view 生成或检查业务结果"
+      ],
+      "success": "样例重建有非零且受控的误差，覆盖画幅尺寸吻合。",
+      "failure": "运行该样例命令时，上述结果无法成立并触发断言失败。",
+      "verification": "npm run check -- residual"
+    },
+    {
+      "id": "probe",
+      "name": "幕面取样地址",
+      "entry": "ui/product.js 与 tools/workflow.js",
+      "module_ids": [
+        "inspect",
+        "panel-lookup",
+        "compose"
+      ],
+      "steps": [
+        "使用示例输入进入 inspect 的处理流程",
+        "由 panel-lookup、compose 生成或检查业务结果"
+      ],
+      "success": "有效坐标返回目标颜色，无效坐标触发错误。",
+      "failure": "运行该样例命令时，上述结果无法成立并触发断言失败。",
+      "verification": "npm run check -- probe"
+    },
+    {
+      "id": "export",
+      "name": "设备 BMP 交付",
+      "entry": "ui/product.js 与 tools/workflow.js",
+      "module_ids": [
+        "panel",
+        "bitmap",
+        "engine"
+      ],
+      "steps": [
+        "使用示例输入进入 panel 的处理流程",
+        "由 bitmap、engine 生成或检查业务结果"
+      ],
+      "success": "BMP 签名和设备宽度与生成的栅格相符。",
+      "failure": "运行该样例命令时，上述结果无法成立并触发断言失败。",
+      "verification": "npm run check -- export"
+    }
+  ],
+  "complexity": {
+    "mechanisms": [
+      {
+        "id": "load",
+        "name": "导入目标及设备",
+        "workflow_ids": [
+          "load"
+        ],
+        "description": "接受样例两台光机，拒绝长度不符的目标 RGB。"
+      },
+      {
+        "id": "projection",
+        "name": "安装投影",
+        "workflow_ids": [
+          "projection"
+        ],
+        "description": "退化仿射无法标定，样例接边探针能查到两台设备。"
+      },
+      {
+        "id": "solo",
+        "name": "独立覆盖",
+        "workflow_ids": [
+          "solo"
+        ],
+        "description": "靠外探针只能收到一台光机。"
+      },
+      {
+        "id": "overlap",
+        "name": "重叠光分配",
+        "workflow_ids": [
+          "overlap"
+        ],
+        "description": "接边样点两台光相加，各通道与目标差小于 0.06。"
+      },
+      {
+        "id": "blackout",
+        "name": "叠加黑位",
+        "workflow_ids": [
+          "blackout"
+        ],
+        "description": "黑目标无法消去设备黑位，样例重叠探针仍有 0.043 的线性光。"
+      },
+      {
+        "id": "limit",
+        "name": "设备亮度上限",
+        "workflow_ids": [
+          "limit"
+        ],
+        "description": "单设备区域的白目标受设备上限约束。"
+      },
+      {
+        "id": "gaps",
+        "name": "未覆盖区",
+        "workflow_ids": [
+          "gaps"
+        ],
+        "description": "撤掉一台设备后报告未覆盖像素，右侧外区没有光源。"
+      },
+      {
+        "id": "residual",
+        "name": "合成误差汇总",
+        "workflow_ids": [
+          "residual"
+        ],
+        "description": "样例重建有非零且受控的误差，覆盖画幅尺寸吻合。"
+      },
+      {
+        "id": "probe",
+        "name": "幕面取样地址",
+        "workflow_ids": [
+          "probe"
+        ],
+        "description": "有效坐标返回目标颜色，无效坐标触发错误。"
+      },
+      {
+        "id": "export",
+        "name": "设备 BMP 交付",
+        "workflow_ids": [
+          "export"
+        ],
+        "description": "BMP 签名和设备宽度与生成的栅格相符。"
+      }
+    ]
+  }
+}
