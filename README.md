@@ -14,13 +14,6 @@ npm start
 
 打开 `http://127.0.0.1:8080`。端口冲突时可以执行 `PORT=8081 npm start`。如需从其他机器访问，请按部署环境设置 `HOST`。
 
-```sh
-docker build -t panorama-balance .
-docker run --rm -p 127.0.0.1:8080:8080 panorama-balance
-```
-
-Docker 构建需要本地已有 `node:22-bookworm` 镜像或能从镜像仓库拉取它。
-
 ## 使用
 
 切换合成、目标、误差和覆盖视图。点击幕面取样以核对哪些设备贡献了线性光，再下载各设备的 BMP 栅格。「JSON 素材」中可编辑示例数据，也可上传同结构 JSON 后应用。
