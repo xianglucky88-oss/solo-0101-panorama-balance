@@ -1,0 +1,426 @@
+{
+  "task": "Two-projector warm-up bitmap optimization and read-back verification",
+  "generatedAt": "2026-12-06T16:25:37.354Z",
+  "assumptions": {
+    "wall": "8x8 cell centers at (x+0.5,y+0.5); special target (x=1,y=0)=188, all other bytes=128",
+    "deviceBmp": "4x4, 24-bit, gray R=G=B",
+    "geometry": "A transform normalized map X=-6+8u,Y=v; B X=1+8u,Y=v; no rotation",
+    "targetTransfer": "Existing sRGB linear decode for wall bytes; projector gamma=1",
+    "timeNodes": [
+      0,
+      5,
+      10,
+      20
+    ],
+    "interpolation": "Piecewise linear between supplied measurement knots; maxima occur at knots because all fixed-code outputs are affine on each interval",
+    "thresholdRule": "mean of all 48 RGB bytes >= local threshold selects high, otherwise low; mode fixed for whole warm-up"
+  },
+  "targetLinear": {
+    "gray128": 0.21586050011389923,
+    "special188": 0.5028864580325687
+  },
+  "geometryMap": [
+    {
+      "wallX": 0,
+      "wallY": 0,
+      "A": {
+        "deviceX": 3,
+        "deviceY": 2
+      },
+      "B": null
+    },
+    {
+      "wallX": 1,
+      "wallY": 0,
+      "A": {
+        "deviceX": 3,
+        "deviceY": 2
+      },
+      "B": {
+        "deviceX": 0,
+        "deviceY": 2
+      }
+    },
+    {
+      "wallX": 2,
+      "wallY": 0,
+      "A": null,
+      "B": {
+        "deviceX": 0,
+        "deviceY": 2
+      }
+    },
+    {
+      "wallX": 3,
+      "wallY": 0,
+      "A": null,
+      "B": {
+        "deviceX": 1,
+        "deviceY": 2
+      }
+    },
+    {
+      "wallX": 4,
+      "wallY": 0,
+      "A": null,
+      "B": {
+        "deviceX": 1,
+        "deviceY": 2
+      }
+    },
+    {
+      "wallX": 5,
+      "wallY": 0,
+      "A": null,
+      "B": {
+        "deviceX": 2,
+        "deviceY": 2
+      }
+    },
+    {
+      "wallX": 6,
+      "wallY": 0,
+      "A": null,
+      "B": {
+        "deviceX": 2,
+        "deviceY": 2
+      }
+    },
+    {
+      "wallX": 7,
+      "wallY": 0,
+      "A": null,
+      "B": {
+        "deviceX": 3,
+        "deviceY": 2
+      }
+    }
+  ],
+  "primaryDelivery": {
+    "files": {
+      "A": "/workspace/warmup_delivery/A_warmup_4x4_24bit.bmp",
+      "B": "/workspace/warmup_delivery/B_warmup_4x4_24bit.bmp",
+      "A_workspace_copy": "/workspace/A_warmup.bmp",
+      "B_workspace_copy": "/workspace/B_warmup.bmp",
+      "A_root_copy": "/workspace/A.bmp",
+      "B_root_copy": "/workspace/B.bmp",
+      "A_delivery_copy": "/workspace/warmup-deliverables/A_warmup.bmp",
+      "B_delivery_copy": "/workspace/warmup-deliverables/B_warmup.bmp"
+    },
+    "bmp": {
+      "width": 4,
+      "height": 4,
+      "bitsPerPixel": 24,
+      "fileSizeBytes": 102,
+      "rowSizeBytes": 12
+    },
+    "sha256": {
+      "A": "cd98b0956ef41d6f6ed3f548c30b53b5604de9f90ebb055cd815544a712ae701",
+      "B": "2c535c2d742b141d883b97605a60b39c4f0713a0ef31735ac9b35eb274dcb14e"
+    },
+    "logicalGrayGridsTopDown": {
+      "A": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          85
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "B": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          170,
+          85,
+          85,
+          85
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "meanAllRgb": {
+      "A": 5.3125,
+      "B": 26.5625
+    },
+    "loadModesAtThreshold21": {
+      "A": "L",
+      "B": "H"
+    },
+    "sampledDevicePixelsTotal": 5,
+    "allowedCodes": [
+      0,
+      85,
+      170,
+      255
+    ]
+  },
+  "optimization": {
+    "baselineOriginal": {
+      "searchSpace": "4^5 assignments to the five geometry-sampled device pixels; all other BMP pixels zero",
+      "minimumMaxLinearChannelError": 0.19711354196743125,
+      "rounded": "0.197114",
+      "selectedCodesTuple_A_B0_B1_B2_B3": [
+        85,
+        170,
+        85,
+        85,
+        85
+      ],
+      "tieCountAtMinimum": 8,
+      "tieCodeTuples": [
+        [
+          85,
+          170,
+          85,
+          85,
+          85
+        ],
+        [
+          85,
+          170,
+          85,
+          85,
+          170
+        ],
+        [
+          85,
+          170,
+          85,
+          170,
+          85
+        ],
+        [
+          85,
+          170,
+          85,
+          170,
+          170
+        ],
+        [
+          85,
+          170,
+          170,
+          85,
+          85
+        ],
+        [
+          85,
+          170,
+          170,
+          85,
+          170
+        ],
+        [
+          85,
+          170,
+          170,
+          170,
+          85
+        ],
+        [
+          85,
+          170,
+          170,
+          170,
+          170
+        ]
+      ],
+      "worst": {
+        "t": 10,
+        "x": 1,
+        "y": 0,
+        "linear": 0.7,
+        "target": 0.5028864580325687
+      }
+    },
+    "perturbedBHigh5sBlack0_24": {
+      "searchSpace": "same exhaustive search with mode-dependent B curve and threshold 21",
+      "globalMinimum": 0.21586050011389923,
+      "roundedGlobalMinimum": "0.215861",
+      "specifiedLowTieTuple": [
+        85,
+        170,
+        0,
+        0,
+        0
+      ],
+      "specifiedLowMaxError": 0.21586050011389923,
+      "specifiedLowModes": {
+        "A": "L",
+        "B": "L"
+      },
+      "selectedNarrativeLowPairFiles": {
+        "A": "/workspace/warmup_delivery/artifacts/04_perturbed_low_tie_pair/A_warmup_low_tie.bmp",
+        "B": "/workspace/warmup_delivery/artifacts/04_perturbed_low_tie_pair/B_warmup_low_tie.bmp"
+      }
+    }
+  },
+  "readbackVerification": {
+    "baselineFirstGroupThreshold21": {
+      "actualMeans": {
+        "A": 5.3125,
+        "B": 26.5625,
+        "threshold": 21
+      },
+      "modes": {
+        "A": "L",
+        "B": "H"
+      },
+      "maxError": 0.19711354196743125,
+      "rounded": "0.197114",
+      "worst": {
+        "t": 10,
+        "wallX": 1,
+        "wallY": 0,
+        "linearRed": 0.7,
+        "targetLinearRed": 0.5028864580325687,
+        "absoluteErrorRed": 0.19711354196743125,
+        "codeA": 85,
+        "codeB": 170
+      },
+      "keyT5RedPoints": {
+        "wallX1_overlap_A85_B170": {
+          "t": 5,
+          "wallX": 1,
+          "wallY": 0,
+          "linearRed": 0.605,
+          "targetLinearRed": 0.5028864580325687,
+          "absoluteErrorRed": 0.10211354196743128,
+          "codeA": 85,
+          "codeB": 170
+        },
+        "wallX2_B_shared170": {
+          "t": 5,
+          "wallX": 2,
+          "wallY": 0,
+          "linearRed": 0.40499999999999997,
+          "targetLinearRed": 0.21586050011389923,
+          "absoluteErrorRed": 0.18913949988610074,
+          "codeA": null,
+          "codeB": 170
+        }
+      }
+    },
+    "thresholdEqualToBMean26_5625ForcedHighWithPerturbedHighBlack": {
+      "threshold": 26.5625,
+      "actualMeans": {
+        "A": 5.3125,
+        "B": 26.5625,
+        "threshold": 26.5625
+      },
+      "modes": {
+        "A": "L",
+        "B": "H"
+      },
+      "t5RedReadings": {
+        "wallX1_overlap": 0.8399999999999999,
+        "wallX2_BShared": 0.6399999999999999
+      },
+      "maxError": 0.42413949988610067,
+      "rounded": "0.424139",
+      "worst": {
+        "t": 5,
+        "wallX": 2,
+        "wallY": 0,
+        "linearRed": 0.6399999999999999,
+        "targetLinearRed": 0.21586050011389923,
+        "absoluteErrorRed": 0.42413949988610067,
+        "codeA": null,
+        "codeB": 170
+      }
+    },
+    "threshold26_625ForcedLowOriginalCurve": {
+      "threshold": 26.625,
+      "actualMeans": {
+        "A": 5.3125,
+        "B": 26.5625,
+        "threshold": 26.625
+      },
+      "modes": {
+        "A": "L",
+        "B": "L"
+      },
+      "t5RedReadings": {
+        "wallX1_overlap": 0.605,
+        "wallX2_BShared": 0.40499999999999997
+      },
+      "maxError": 0.19711354196743125,
+      "rounded": "0.197114",
+      "worst": {
+        "t": 10,
+        "wallX": 1,
+        "wallY": 0,
+        "linearRed": 0.7,
+        "targetLinearRed": 0.5028864580325687,
+        "absoluteErrorRed": 0.19711354196743125,
+        "codeA": 85,
+        "codeB": 170
+      }
+    },
+    "threshold21AfterBOtherThreeZero": {
+      "editedBFile": "/workspace/warmup_delivery/artifacts/03_final_B_three_zero_threshold21/B_copy_shared170_other3_zero.bmp",
+      "actualBMean": 10.625,
+      "modes": {
+        "A": "L",
+        "B": "L"
+      },
+      "t5RedReadings": {
+        "wallX1_overlap": 0.605,
+        "wallX2_BShared": 0.40499999999999997
+      },
+      "maxError": 0.21586050011389923,
+      "rounded": "0.215861",
+      "worst": {
+        "t": 0,
+        "wallX": 3,
+        "wallY": 0,
+        "linearRed": 0,
+        "targetLinearRed": 0.21586050011389923,
+        "absoluteErrorRed": 0.21586050011389923,
+        "codeA": null,
+        "codeB": 0
+      }
+    }
+  },
+  "stageArtifacts": {
+    "readbackFirstGroup": "/workspace/warmup_delivery/artifacts/01_readback_first_group",
+    "copyThree85Shared170": "/workspace/warmup_delivery/artifacts/02_copy_B_three85_shared170",
+    "finalThreeZero": "/workspace/warmup_delivery/artifacts/03_final_B_three_zero_threshold21",
+    "perturbedLowPair": "/workspace/warmup_delivery/artifacts/04_perturbed_low_tie_pair",
+    "topLevelFinalReadbackPair": "/workspace/readback_final"
+  }
+}
