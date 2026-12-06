@@ -47,6 +47,10 @@
     {
       "workflow_id": "export",
       "command": "npm run check -- export"
+    },
+    {
+      "workflow_id": "low-memory",
+      "command": "npm run check -- low-memory"
     }
   ]
 }

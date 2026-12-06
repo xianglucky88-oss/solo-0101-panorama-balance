@@ -24,6 +24,28 @@
       ]
     },
     {
+      "id": "proof",
+      "paths": [
+        "domain/proof.js"
+      ],
+      "responsibility": "提供 64×48、224/48 奇偶灰码及甲乙设备参数的固定低内存校样。",
+      "consumers": [
+        "tools/low-memory-check.js",
+        "domain/low-memory-delivery.js"
+      ]
+    },
+    {
+      "id": "low-memory-delivery",
+      "paths": [
+        "domain/low-memory-delivery.js"
+      ],
+      "responsibility": "提供额度预检、逐 BMP 扫描行顺序确认交付、短写/拒绝报告和真实取样地址摘要重算。",
+      "consumers": [
+        "tools/low-memory-check.js",
+        "tools/workflow.js"
+      ]
+    },
+    {
       "id": "compose",
       "paths": [
         "domain/compose.js"
@@ -391,6 +413,27 @@
       "success": "BMP 签名和设备宽度与生成的栅格相符。",
       "failure": "运行该样例命令时，上述结果无法成立并触发断言失败。",
       "verification": "npm run check -- export"
+    },
+    {
+      "id": "low-memory",
+      "name": "低内存顺序交付",
+      "entry": "tools/low-memory-check.js 与 tools/workflow.js",
+      "module_ids": [
+        "proof",
+        "low-memory-delivery",
+        "engine",
+        "bitmap"
+      ],
+      "steps": [
+        "用固定 64×48 奇偶灰码校样和甲乙设备参数运行额度预检",
+        "以 178 字节工作集逐头、逐补齐扫描行追加并等待确认",
+        "组装实收 BMP，与普通 calibrate/encodeBmp 逐字节比较",
+        "按真实反解取样地址和确认量化码重算未覆盖、搭接、最大误差和 RMS",
+        "验证 177 字节零写入、延迟确认、乙非首行短写和接收端拒绝"
+      ],
+      "success": "178 字节及充裕额度下交件和摘要均与普通结果一致；177 字节无写入；延迟确认完成后一致；短写/拒绝报告乙失败。",
+      "failure": "任一字节、摘要、确认时序或设备失败报告不满足要求时断言失败。",
+      "verification": "npm run check -- low-memory"
     }
   ],
   "complexity": {
@@ -474,6 +517,14 @@
           "export"
         ],
         "description": "BMP 签名和设备宽度与生成的栅格相符。"
+      },
+      {
+        "id": "low-memory",
+        "name": "低内存顺序交付",
+        "workflow_ids": [
+          "low-memory"
+        ],
+        "description": "178 字节头加最宽补齐行逐行交付，确认后逐字节等同普通校光，并重算真实地址误差。"
       }
     ]
   }

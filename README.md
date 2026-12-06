@@ -9,6 +9,7 @@
 ```sh
 npm run build
 npm run check
+npm run check -- low-memory
 npm start
 ```
 
