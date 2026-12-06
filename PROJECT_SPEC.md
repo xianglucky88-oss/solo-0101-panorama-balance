@@ -30,5 +30,10 @@
 | 合成误差汇总 | `npm run check -- residual` | 样例重建有非零且受控的误差，覆盖画幅尺寸吻合。 |
 | 幕面取样地址 | `npm run check -- probe` | 有效坐标返回目标颜色，无效坐标触发错误。 |
 | 设备 BMP 交付 | `npm run check -- export` | BMP 签名和设备宽度与生成的栅格相符。 |
+| 双眼镜字幕烧录校样 | `npm run check -- subtitle` | 贴签互换下唯一辨认头一↔乙、头二↔甲；唯一达标共用码为后列左格满码＋右格满码，复算全部命中；对换首枚左格使头一右红为 1/2 且偏差 1/4 超差；去掉第二闪图报待辨认（两解），头二末读数改 3/4 报校验不符（零解），删右格绿贡献后可辨认但烧录无解；逐机 BMP 回读码集一致，普通校光检查照旧。 |
 
 `npm run check` 会执行表中所有检查。样例覆盖当前交付的生产入口，全面的设备、平台和性能测试仍待展开。
+
+## 双眼镜字幕烧录
+
+`domain/subtitle.js` 提供 `identifyHeads`、`solveBurn`/`runSubtitlePipeline`、`readbackReport`、`subtitleDeliveries`/`readMachineBmp` 与容差/分数格式化；`domain/subtitle-proof.js` 是题目校样素材及三种变异；`tools/subtitle-scenarios.js` 锁定全部可观察结论，`tools/subtitle.js` 运行校样并把逐机 BMP 与 `subtitle-proof-report.json`/`.md` 写入 `output/subtitle/`。页面 `ui/subtitle.js` 在 `index.html` 的校样面板中呈现同一流水线。裁决三态为：唯一双射 `identified`（已辨认）、多解 `ambiguous`（待辨认）、零解 `mismatch`（校验不符）；烧码无共用达标集时 `no-solution`（烧录无解、停交）。

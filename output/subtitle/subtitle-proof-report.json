@@ -1,0 +1,908 @@
+{
+  "ok": true,
+  "job": {
+    "version": 1,
+    "kind": "dual-glasses-subtitle",
+    "name": "校样：拼幕校光双眼镜字幕烧录",
+    "tolerance": 0.0625,
+    "channels": [
+      {
+        "id": "left-first",
+        "machine": "left-machine",
+        "label": "左格候选一（首枚）",
+        "codes": [
+          {
+            "id": "zero",
+            "code": 0,
+            "drive": 0,
+            "label": "零码"
+          },
+          {
+            "id": "full",
+            "code": 1,
+            "drive": 255,
+            "label": "首枚左格满码",
+            "note": "向乙/甲左点添红 1、1/4；另向乙右点添红 1/4",
+            "increments": {
+              "yi": {
+                "L": {
+                  "R": 1
+                },
+                "R": {
+                  "R": 0.25
+                }
+              },
+              "jia": {
+                "L": {
+                  "R": 0.25
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "left-second",
+        "machine": "left-machine",
+        "label": "左格候选二（后列）",
+        "codes": [
+          {
+            "id": "zero",
+            "code": 0,
+            "drive": 0,
+            "label": "零码"
+          },
+          {
+            "id": "full",
+            "code": 1,
+            "drive": 255,
+            "label": "后列左格满码",
+            "note": "向乙/甲左点添红 1、1/4；无右点附加贡献",
+            "increments": {
+              "yi": {
+                "L": {
+                  "R": 1
+                }
+              },
+              "jia": {
+                "L": {
+                  "R": 0.25
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "right",
+        "machine": "right-machine",
+        "label": "右格通道",
+        "codes": [
+          {
+            "id": "zero",
+            "code": 0,
+            "drive": 0,
+            "label": "零码"
+          },
+          {
+            "id": "full",
+            "code": 1,
+            "drive": 255,
+            "label": "右格满码",
+            "note": "向乙/甲右点添红 1/4、1；另添乙右绿 1/8",
+            "increments": {
+              "yi": {
+                "R": {
+                  "R": 0.25,
+                  "G": 0.125
+                }
+              },
+              "jia": {
+                "R": {
+                  "R": 1
+                }
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "exactUnlisted": true,
+    "flashes": [
+      {
+        "id": "f1",
+        "label": "闪图一"
+      },
+      {
+        "id": "f2",
+        "label": "闪图二"
+      }
+    ],
+    "models": [
+      {
+        "id": "jia",
+        "label": "甲",
+        "references": {
+          "f1": {
+            "R": 0.5
+          },
+          "f2": {
+            "R": 0.25
+          }
+        }
+      },
+      {
+        "id": "yi",
+        "label": "乙",
+        "references": {
+          "f1": {
+            "R": 0.5
+          },
+          "f2": {
+            "R": 0.75
+          }
+        }
+      }
+    ],
+    "heads": [
+      {
+        "id": "h1",
+        "label": "头一",
+        "sticker": "甲",
+        "readings": {
+          "f1": {
+            "R": 0.5
+          },
+          "f2": {
+            "R": 0.75
+          }
+        }
+      },
+      {
+        "id": "h2",
+        "label": "头二",
+        "sticker": "乙",
+        "readings": {
+          "f1": {
+            "R": 0.5
+          },
+          "f2": {
+            "R": 0.25
+          }
+        }
+      }
+    ],
+    "points": [
+      {
+        "id": "L",
+        "label": "左点"
+      },
+      {
+        "id": "R",
+        "label": "右点"
+      }
+    ],
+    "base": {
+      "jia": {
+        "L": {
+          "R": 0,
+          "G": 0,
+          "B": 0
+        },
+        "R": {
+          "R": 0,
+          "G": 0,
+          "B": 0
+        }
+      },
+      "yi": {
+        "L": {
+          "R": 0,
+          "G": 0,
+          "B": 0
+        },
+        "R": {
+          "R": 0,
+          "G": 0,
+          "B": 0
+        }
+      }
+    },
+    "targets": {
+      "h1": {
+        "L": {
+          "R": 1
+        },
+        "R": {
+          "R": 0.25,
+          "G": 0.125
+        }
+      },
+      "h2": {
+        "L": {
+          "R": 0.25
+        },
+        "R": {
+          "R": 1
+        }
+      }
+    },
+    "machines": [
+      {
+        "id": "left-machine",
+        "label": "左格"
+      },
+      {
+        "id": "right-machine",
+        "label": "右格"
+      }
+    ]
+  },
+  "identification": {
+    "status": "identified",
+    "verdict": "已辨认",
+    "mapping": {
+      "h1": "yi",
+      "h2": "jia"
+    },
+    "permutations": [
+      {
+        "mapping": {
+          "h1": "yi",
+          "h2": "jia"
+        },
+        "pairs": [
+          {
+            "headId": "h1",
+            "modelId": "yi",
+            "compatible": true,
+            "worst": 0,
+            "checks": [
+              {
+                "flashId": "f1",
+                "flashLabel": "闪图一",
+                "channel": "R",
+                "channelLabel": "红",
+                "reference": 0.5,
+                "reading": 0.5,
+                "tolerance": 0.0625,
+                "diff": 0,
+                "ok": true
+              },
+              {
+                "flashId": "f2",
+                "flashLabel": "闪图二",
+                "channel": "R",
+                "channelLabel": "红",
+                "reference": 0.75,
+                "reading": 0.75,
+                "tolerance": 0.0625,
+                "diff": 0,
+                "ok": true
+              }
+            ]
+          },
+          {
+            "headId": "h2",
+            "modelId": "jia",
+            "compatible": true,
+            "worst": 0,
+            "checks": [
+              {
+                "flashId": "f1",
+                "flashLabel": "闪图一",
+                "channel": "R",
+                "channelLabel": "红",
+                "reference": 0.5,
+                "reading": 0.5,
+                "tolerance": 0.0625,
+                "diff": 0,
+                "ok": true
+              },
+              {
+                "flashId": "f2",
+                "flashLabel": "闪图二",
+                "channel": "R",
+                "channelLabel": "红",
+                "reference": 0.25,
+                "reading": 0.25,
+                "tolerance": 0.0625,
+                "diff": 0,
+                "ok": true
+              }
+            ]
+          }
+        ],
+        "valid": true
+      }
+    ],
+    "matrix": [
+      {
+        "headId": "h1",
+        "headLabel": "头一",
+        "sticker": "甲",
+        "models": [
+          {
+            "headId": "h1",
+            "modelId": "jia",
+            "compatible": false,
+            "worst": 0.5,
+            "checks": [
+              {
+                "flashId": "f1",
+                "flashLabel": "闪图一",
+                "channel": "R",
+                "channelLabel": "红",
+                "reference": 0.5,
+                "reading": 0.5,
+                "tolerance": 0.0625,
+                "diff": 0,
+                "ok": true
+              },
+              {
+                "flashId": "f2",
+                "flashLabel": "闪图二",
+                "channel": "R",
+                "channelLabel": "红",
+                "reference": 0.25,
+                "reading": 0.75,
+                "tolerance": 0.0625,
+                "diff": 0.5,
+                "ok": false
+              }
+            ]
+          },
+          {
+            "headId": "h1",
+            "modelId": "yi",
+            "compatible": true,
+            "worst": 0,
+            "checks": [
+              {
+                "flashId": "f1",
+                "flashLabel": "闪图一",
+                "channel": "R",
+                "channelLabel": "红",
+                "reference": 0.5,
+                "reading": 0.5,
+                "tolerance": 0.0625,
+                "diff": 0,
+                "ok": true
+              },
+              {
+                "flashId": "f2",
+                "flashLabel": "闪图二",
+                "channel": "R",
+                "channelLabel": "红",
+                "reference": 0.75,
+                "reading": 0.75,
+                "tolerance": 0.0625,
+                "diff": 0,
+                "ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "headId": "h2",
+        "headLabel": "头二",
+        "sticker": "乙",
+        "models": [
+          {
+            "headId": "h2",
+            "modelId": "jia",
+            "compatible": true,
+            "worst": 0,
+            "checks": [
+              {
+                "flashId": "f1",
+                "flashLabel": "闪图一",
+                "channel": "R",
+                "channelLabel": "红",
+                "reference": 0.5,
+                "reading": 0.5,
+                "tolerance": 0.0625,
+                "diff": 0,
+                "ok": true
+              },
+              {
+                "flashId": "f2",
+                "flashLabel": "闪图二",
+                "channel": "R",
+                "channelLabel": "红",
+                "reference": 0.25,
+                "reading": 0.25,
+                "tolerance": 0.0625,
+                "diff": 0,
+                "ok": true
+              }
+            ]
+          },
+          {
+            "headId": "h2",
+            "modelId": "yi",
+            "compatible": false,
+            "worst": 0.5,
+            "checks": [
+              {
+                "flashId": "f1",
+                "flashLabel": "闪图一",
+                "channel": "R",
+                "channelLabel": "红",
+                "reference": 0.5,
+                "reading": 0.5,
+                "tolerance": 0.0625,
+                "diff": 0,
+                "ok": true
+              },
+              {
+                "flashId": "f2",
+                "flashLabel": "闪图二",
+                "channel": "R",
+                "channelLabel": "红",
+                "reference": 0.75,
+                "reading": 0.25,
+                "tolerance": 0.0625,
+                "diff": 0.5,
+                "ok": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "solved": {
+    "assignment": {
+      "left-first": "zero",
+      "left-second": "full",
+      "right": "full"
+    },
+    "checks": [
+      {
+        "headId": "h1",
+        "pointId": "L",
+        "channel": "R",
+        "value": 1,
+        "tolerance": 0.0625,
+        "actual": 1,
+        "signedDiff": 0,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "headId": "h1",
+        "pointId": "L",
+        "channel": "G",
+        "value": 0,
+        "tolerance": 0,
+        "actual": 0,
+        "signedDiff": 0,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "headId": "h1",
+        "pointId": "L",
+        "channel": "B",
+        "value": 0,
+        "tolerance": 0,
+        "actual": 0,
+        "signedDiff": 0,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "headId": "h1",
+        "pointId": "R",
+        "channel": "R",
+        "value": 0.25,
+        "tolerance": 0.0625,
+        "actual": 0.25,
+        "signedDiff": 0,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "headId": "h1",
+        "pointId": "R",
+        "channel": "G",
+        "value": 0.125,
+        "tolerance": 0.0625,
+        "actual": 0.125,
+        "signedDiff": 0,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "headId": "h1",
+        "pointId": "R",
+        "channel": "B",
+        "value": 0,
+        "tolerance": 0,
+        "actual": 0,
+        "signedDiff": 0,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "headId": "h2",
+        "pointId": "L",
+        "channel": "R",
+        "value": 0.25,
+        "tolerance": 0.0625,
+        "actual": 0.25,
+        "signedDiff": 0,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "headId": "h2",
+        "pointId": "L",
+        "channel": "G",
+        "value": 0,
+        "tolerance": 0,
+        "actual": 0,
+        "signedDiff": 0,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "headId": "h2",
+        "pointId": "L",
+        "channel": "B",
+        "value": 0,
+        "tolerance": 0,
+        "actual": 0,
+        "signedDiff": 0,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "headId": "h2",
+        "pointId": "R",
+        "channel": "R",
+        "value": 1,
+        "tolerance": 0.0625,
+        "actual": 1,
+        "signedDiff": 0,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "headId": "h2",
+        "pointId": "R",
+        "channel": "G",
+        "value": 0,
+        "tolerance": 0,
+        "actual": 0,
+        "signedDiff": 0,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "headId": "h2",
+        "pointId": "R",
+        "channel": "B",
+        "value": 0,
+        "tolerance": 0,
+        "actual": 0,
+        "signedDiff": 0,
+        "diff": 0,
+        "ok": true
+      }
+    ]
+  },
+  "deliveries": {
+    "files": [
+      {
+        "machineId": "left-machine",
+        "label": "左格",
+        "fileName": "subtitle-left-machine.bmp",
+        "bytes": 1590,
+        "width": 32,
+        "height": 16
+      },
+      {
+        "machineId": "right-machine",
+        "label": "右格",
+        "fileName": "subtitle-right-machine.bmp",
+        "bytes": 822,
+        "width": 16,
+        "height": 16
+      }
+    ],
+    "readback": {
+      "left-machine": {
+        "left-first": "zero",
+        "left-second": "full"
+      },
+      "right-machine": {
+        "right": "full"
+      }
+    }
+  },
+  "plannedReadback": {
+    "verdict": "回读合格",
+    "violations": 0
+  },
+  "swapped": {
+    "violations": [
+      {
+        "headId": "h1",
+        "pointId": "R",
+        "channel": "R",
+        "actual": 0.5,
+        "target": 0.25,
+        "tolerance": 0.0625,
+        "diff": 0.25
+      }
+    ]
+  },
+  "variants": {
+    "noSecond": {
+      "permutations": 2,
+      "verdict": "待辨认"
+    },
+    "headTwoBad": {
+      "permutations": 0,
+      "verdict": "校验不符"
+    },
+    "noGreen": {
+      "identification": "已辨认",
+      "burn": "烧录无解",
+      "missing": {
+        "head": "h1",
+        "point": "R",
+        "channel": "G",
+        "required": 0.125
+      }
+    }
+  },
+  "findings": [
+    {
+      "name": "identify",
+      "description": "读数头与型号唯一对应（贴甲乙实读乙甲）",
+      "ok": true,
+      "mapping": {
+        "h1": "yi",
+        "h2": "jia"
+      },
+      "verdict": "已辨认"
+    },
+    {
+      "name": "solve",
+      "description": "共用达标码＝后列左格 + 右格",
+      "ok": true,
+      "assignment": {
+        "left-first": "zero",
+        "left-second": "full",
+        "right": "full"
+      },
+      "checks": [
+        {
+          "headId": "h1",
+          "pointId": "L",
+          "channel": "R",
+          "value": 1,
+          "tolerance": 0.0625,
+          "actual": 1,
+          "signedDiff": 0,
+          "diff": 0,
+          "ok": true
+        },
+        {
+          "headId": "h1",
+          "pointId": "L",
+          "channel": "G",
+          "value": 0,
+          "tolerance": 0,
+          "actual": 0,
+          "signedDiff": 0,
+          "diff": 0,
+          "ok": true
+        },
+        {
+          "headId": "h1",
+          "pointId": "L",
+          "channel": "B",
+          "value": 0,
+          "tolerance": 0,
+          "actual": 0,
+          "signedDiff": 0,
+          "diff": 0,
+          "ok": true
+        },
+        {
+          "headId": "h1",
+          "pointId": "R",
+          "channel": "R",
+          "value": 0.25,
+          "tolerance": 0.0625,
+          "actual": 0.25,
+          "signedDiff": 0,
+          "diff": 0,
+          "ok": true
+        },
+        {
+          "headId": "h1",
+          "pointId": "R",
+          "channel": "G",
+          "value": 0.125,
+          "tolerance": 0.0625,
+          "actual": 0.125,
+          "signedDiff": 0,
+          "diff": 0,
+          "ok": true
+        },
+        {
+          "headId": "h1",
+          "pointId": "R",
+          "channel": "B",
+          "value": 0,
+          "tolerance": 0,
+          "actual": 0,
+          "signedDiff": 0,
+          "diff": 0,
+          "ok": true
+        },
+        {
+          "headId": "h2",
+          "pointId": "L",
+          "channel": "R",
+          "value": 0.25,
+          "tolerance": 0.0625,
+          "actual": 0.25,
+          "signedDiff": 0,
+          "diff": 0,
+          "ok": true
+        },
+        {
+          "headId": "h2",
+          "pointId": "L",
+          "channel": "G",
+          "value": 0,
+          "tolerance": 0,
+          "actual": 0,
+          "signedDiff": 0,
+          "diff": 0,
+          "ok": true
+        },
+        {
+          "headId": "h2",
+          "pointId": "L",
+          "channel": "B",
+          "value": 0,
+          "tolerance": 0,
+          "actual": 0,
+          "signedDiff": 0,
+          "diff": 0,
+          "ok": true
+        },
+        {
+          "headId": "h2",
+          "pointId": "R",
+          "channel": "R",
+          "value": 1,
+          "tolerance": 0.0625,
+          "actual": 1,
+          "signedDiff": 0,
+          "diff": 0,
+          "ok": true
+        },
+        {
+          "headId": "h2",
+          "pointId": "R",
+          "channel": "G",
+          "value": 0,
+          "tolerance": 0,
+          "actual": 0,
+          "signedDiff": 0,
+          "diff": 0,
+          "ok": true
+        },
+        {
+          "headId": "h2",
+          "pointId": "R",
+          "channel": "B",
+          "value": 0,
+          "tolerance": 0,
+          "actual": 0,
+          "signedDiff": 0,
+          "diff": 0,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "bmp",
+      "description": "逐机 BMP 交付与回读一致",
+      "ok": true,
+      "files": [
+        {
+          "machineId": "left-machine",
+          "label": "左格",
+          "fileName": "subtitle-left-machine.bmp",
+          "bytes": 1590,
+          "width": 32,
+          "height": 16
+        },
+        {
+          "machineId": "right-machine",
+          "label": "右格",
+          "fileName": "subtitle-right-machine.bmp",
+          "bytes": 822,
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "readback": {
+        "left-machine": {
+          "left-first": "zero",
+          "left-second": "full"
+        },
+        "right-machine": {
+          "right": "full"
+        }
+      }
+    },
+    {
+      "name": "readback-planned",
+      "description": "回读计划码复算无超差",
+      "ok": true,
+      "verdict": "回读合格",
+      "violations": 0
+    },
+    {
+      "name": "swap-left",
+      "description": "对换左格码：头一右红 1/2 超差",
+      "ok": true,
+      "violations": [
+        {
+          "headId": "h1",
+          "pointId": "R",
+          "channel": "R",
+          "actual": 0.5,
+          "target": 0.25,
+          "tolerance": 0.0625,
+          "diff": 0.25
+        }
+      ]
+    },
+    {
+      "name": "variant-no-second-flash",
+      "description": "去掉第二闪图应待辨认（两解）",
+      "ok": true,
+      "permutations": 2,
+      "verdict": "待辨认"
+    },
+    {
+      "name": "variant-head-two-3-4",
+      "description": "头二末读数改 3/4 应校验不符（零解）",
+      "ok": true,
+      "permutations": 0,
+      "verdict": "校验不符"
+    },
+    {
+      "name": "variant-no-right-green",
+      "description": "删右格绿贡献：可辨认但烧录无解",
+      "ok": true,
+      "identification": "已辨认",
+      "burn": "烧录无解",
+      "missing": {
+        "head": "h1",
+        "point": "R",
+        "channel": "G",
+        "required": 0.125
+      }
+    },
+    {
+      "name": "ordinary-calibration",
+      "description": "普通校光照旧：样例两台光机与接边分配不变",
+      "ok": true,
+      "panels": 2,
+      "rms": 0.013159123358596776
+    }
+  ]
+}

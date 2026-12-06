@@ -1,6 +1,7 @@
 import {byId} from './document.js';
 import {parseDraft, readDraft} from './editor.js';
 import {demo, run, mount} from './product.js';
+import {mountSubtitle} from './subtitle.js';
 const editor = byId('source');
 const status = byId('status');
 const sample = () => { editor.value = JSON.stringify(demo()); };
@@ -28,3 +29,4 @@ byId('upload').addEventListener('change', async (event) => {
 });
 sample();
 renderDraft();
+mountSubtitle();
