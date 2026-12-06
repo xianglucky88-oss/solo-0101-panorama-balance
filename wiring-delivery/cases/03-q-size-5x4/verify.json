@@ -1,0 +1,3396 @@
+{
+  "caseDir": "/workspace/wiring-delivery/cases/03-q-size-5x4",
+  "orderId": "proof-main",
+  "orderTitle": "共享源光机接线校样·原工单（幕 10×8，首行 0–5 红 1/2）",
+  "orderOverridden": false,
+  "accepted": false,
+  "verdict": "REJECT_CONFIRM",
+  "rejectReasons": [
+    {
+      "code": "SOURCE_SIZE_MISMATCH",
+      "message": "源 Q 尺寸不符：工单定尺寸 4×4，实际位图 5×4"
+    }
+  ],
+  "licenseAudit": [
+    {
+      "machine": "A",
+      "source": "P",
+      "flip": false,
+      "connection": "normal",
+      "licensed": true,
+      "allowed": [
+        "P@正常",
+        "R@正常"
+      ]
+    },
+    {
+      "machine": "B",
+      "source": "P",
+      "flip": true,
+      "connection": "mirror-row-flip",
+      "licensed": true,
+      "allowed": [
+        "P@镜像",
+        "Q@正常"
+      ]
+    },
+    {
+      "machine": "C",
+      "source": "Q",
+      "flip": false,
+      "connection": "normal",
+      "licensed": true,
+      "allowed": [
+        "Q@正常"
+      ]
+    }
+  ],
+  "wiringAudit": {
+    "complete": true,
+    "unknownMachines": [],
+    "unknownSources": [],
+    "duplicateMachines": [],
+    "missingMachines": []
+  },
+  "fileAudit": [
+    {
+      "source": "P",
+      "file": "sources/P.bmp",
+      "exists": true,
+      "declared": {
+        "width": 6,
+        "height": 4
+      },
+      "actual": {
+        "width": 6,
+        "height": 4
+      },
+      "sizeMatch": true,
+      "decoded": true,
+      "error": null
+    },
+    {
+      "source": "Q",
+      "file": "sources/Q.bmp",
+      "exists": true,
+      "declared": {
+        "width": 4,
+        "height": 4
+      },
+      "actual": {
+        "width": 5,
+        "height": 4
+      },
+      "sizeMatch": false,
+      "decoded": true,
+      "error": null
+    }
+  ],
+  "enabledSources": [
+    "P",
+    "Q"
+  ],
+  "enabledSourceCount": 2,
+  "connectionCount": 3,
+  "cells": [
+    {
+      "x": 0,
+      "y": 0,
+      "covered": true,
+      "target": [
+        "1/2",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "1/2",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false,
+          "map": {
+            "sourceX": 1,
+            "sourceY": 0,
+            "windowX": 0,
+            "windowY": 0
+          },
+          "codes": [
+            255,
+            0,
+            0
+          ],
+          "lights": [
+            "1/2",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "covered": true,
+      "target": [
+        "1/2",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "1/2",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false,
+          "map": {
+            "sourceX": 2,
+            "sourceY": 0,
+            "windowX": 1,
+            "windowY": 0
+          },
+          "codes": [
+            255,
+            0,
+            0
+          ],
+          "lights": [
+            "1/2",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "covered": true,
+      "target": [
+        "1/2",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "1/2",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false,
+          "map": {
+            "sourceX": 3,
+            "sourceY": 0,
+            "windowX": 2,
+            "windowY": 0
+          },
+          "codes": [
+            255,
+            0,
+            0
+          ],
+          "lights": [
+            "1/2",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        },
+        {
+          "machine": "B",
+          "source": "P",
+          "flip": true,
+          "map": {
+            "sourceX": 4,
+            "sourceY": 0,
+            "windowX": 3,
+            "windowY": 0
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "covered": true,
+      "target": [
+        "1/2",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "1/2",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false,
+          "map": {
+            "sourceX": 4,
+            "sourceY": 0,
+            "windowX": 3,
+            "windowY": 0
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        },
+        {
+          "machine": "B",
+          "source": "P",
+          "flip": true,
+          "map": {
+            "sourceX": 3,
+            "sourceY": 0,
+            "windowX": 2,
+            "windowY": 0
+          },
+          "codes": [
+            255,
+            0,
+            0
+          ],
+          "lights": [
+            "1/2",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "covered": true,
+      "target": [
+        "1/2",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "1/2",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "B",
+          "source": "P",
+          "flip": true,
+          "map": {
+            "sourceX": 2,
+            "sourceY": 0,
+            "windowX": 1,
+            "windowY": 0
+          },
+          "codes": [
+            255,
+            0,
+            0
+          ],
+          "lights": [
+            "1/2",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "covered": true,
+      "target": [
+        "1/2",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "1/2",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "B",
+          "source": "P",
+          "flip": true,
+          "map": {
+            "sourceX": 1,
+            "sourceY": 0,
+            "windowX": 0,
+            "windowY": 0
+          },
+          "codes": [
+            255,
+            0,
+            0
+          ],
+          "lights": [
+            "1/2",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "C",
+          "source": "Q",
+          "flip": false,
+          "map": {
+            "sourceX": 0,
+            "sourceY": 0,
+            "windowX": 0,
+            "windowY": 0
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "C",
+          "source": "Q",
+          "flip": false,
+          "map": {
+            "sourceX": 1,
+            "sourceY": 0,
+            "windowX": 1,
+            "windowY": 0
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "C",
+          "source": "Q",
+          "flip": false,
+          "map": {
+            "sourceX": 2,
+            "sourceY": 0,
+            "windowX": 2,
+            "windowY": 0
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 9,
+      "y": 0,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "C",
+          "source": "Q",
+          "flip": false,
+          "map": {
+            "sourceX": 3,
+            "sourceY": 0,
+            "windowX": 3,
+            "windowY": 0
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false,
+          "map": {
+            "sourceX": 1,
+            "sourceY": 1,
+            "windowX": 0,
+            "windowY": 1
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false,
+          "map": {
+            "sourceX": 2,
+            "sourceY": 1,
+            "windowX": 1,
+            "windowY": 1
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false,
+          "map": {
+            "sourceX": 3,
+            "sourceY": 1,
+            "windowX": 2,
+            "windowY": 1
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        },
+        {
+          "machine": "B",
+          "source": "P",
+          "flip": true,
+          "map": {
+            "sourceX": 4,
+            "sourceY": 1,
+            "windowX": 3,
+            "windowY": 1
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false,
+          "map": {
+            "sourceX": 4,
+            "sourceY": 1,
+            "windowX": 3,
+            "windowY": 1
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        },
+        {
+          "machine": "B",
+          "source": "P",
+          "flip": true,
+          "map": {
+            "sourceX": 3,
+            "sourceY": 1,
+            "windowX": 2,
+            "windowY": 1
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "B",
+          "source": "P",
+          "flip": true,
+          "map": {
+            "sourceX": 2,
+            "sourceY": 1,
+            "windowX": 1,
+            "windowY": 1
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "B",
+          "source": "P",
+          "flip": true,
+          "map": {
+            "sourceX": 1,
+            "sourceY": 1,
+            "windowX": 0,
+            "windowY": 1
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "C",
+          "source": "Q",
+          "flip": false,
+          "map": {
+            "sourceX": 0,
+            "sourceY": 1,
+            "windowX": 0,
+            "windowY": 1
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "C",
+          "source": "Q",
+          "flip": false,
+          "map": {
+            "sourceX": 1,
+            "sourceY": 1,
+            "windowX": 1,
+            "windowY": 1
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 8,
+      "y": 1,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "C",
+          "source": "Q",
+          "flip": false,
+          "map": {
+            "sourceX": 2,
+            "sourceY": 1,
+            "windowX": 2,
+            "windowY": 1
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 9,
+      "y": 1,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "C",
+          "source": "Q",
+          "flip": false,
+          "map": {
+            "sourceX": 3,
+            "sourceY": 1,
+            "windowX": 3,
+            "windowY": 1
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false,
+          "map": {
+            "sourceX": 1,
+            "sourceY": 2,
+            "windowX": 0,
+            "windowY": 2
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false,
+          "map": {
+            "sourceX": 2,
+            "sourceY": 2,
+            "windowX": 1,
+            "windowY": 2
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false,
+          "map": {
+            "sourceX": 3,
+            "sourceY": 2,
+            "windowX": 2,
+            "windowY": 2
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        },
+        {
+          "machine": "B",
+          "source": "P",
+          "flip": true,
+          "map": {
+            "sourceX": 4,
+            "sourceY": 2,
+            "windowX": 3,
+            "windowY": 2
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false,
+          "map": {
+            "sourceX": 4,
+            "sourceY": 2,
+            "windowX": 3,
+            "windowY": 2
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        },
+        {
+          "machine": "B",
+          "source": "P",
+          "flip": true,
+          "map": {
+            "sourceX": 3,
+            "sourceY": 2,
+            "windowX": 2,
+            "windowY": 2
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "B",
+          "source": "P",
+          "flip": true,
+          "map": {
+            "sourceX": 2,
+            "sourceY": 2,
+            "windowX": 1,
+            "windowY": 2
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "B",
+          "source": "P",
+          "flip": true,
+          "map": {
+            "sourceX": 1,
+            "sourceY": 2,
+            "windowX": 0,
+            "windowY": 2
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "C",
+          "source": "Q",
+          "flip": false,
+          "map": {
+            "sourceX": 0,
+            "sourceY": 2,
+            "windowX": 0,
+            "windowY": 2
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 7,
+      "y": 2,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "C",
+          "source": "Q",
+          "flip": false,
+          "map": {
+            "sourceX": 1,
+            "sourceY": 2,
+            "windowX": 1,
+            "windowY": 2
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 8,
+      "y": 2,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "C",
+          "source": "Q",
+          "flip": false,
+          "map": {
+            "sourceX": 2,
+            "sourceY": 2,
+            "windowX": 2,
+            "windowY": 2
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 9,
+      "y": 2,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "C",
+          "source": "Q",
+          "flip": false,
+          "map": {
+            "sourceX": 3,
+            "sourceY": 2,
+            "windowX": 3,
+            "windowY": 2
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false,
+          "map": {
+            "sourceX": 1,
+            "sourceY": 3,
+            "windowX": 0,
+            "windowY": 3
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false,
+          "map": {
+            "sourceX": 2,
+            "sourceY": 3,
+            "windowX": 1,
+            "windowY": 3
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false,
+          "map": {
+            "sourceX": 3,
+            "sourceY": 3,
+            "windowX": 2,
+            "windowY": 3
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        },
+        {
+          "machine": "B",
+          "source": "P",
+          "flip": true,
+          "map": {
+            "sourceX": 4,
+            "sourceY": 3,
+            "windowX": 3,
+            "windowY": 3
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false,
+          "map": {
+            "sourceX": 4,
+            "sourceY": 3,
+            "windowX": 3,
+            "windowY": 3
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        },
+        {
+          "machine": "B",
+          "source": "P",
+          "flip": true,
+          "map": {
+            "sourceX": 3,
+            "sourceY": 3,
+            "windowX": 2,
+            "windowY": 3
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "B",
+          "source": "P",
+          "flip": true,
+          "map": {
+            "sourceX": 2,
+            "sourceY": 3,
+            "windowX": 1,
+            "windowY": 3
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "B",
+          "source": "P",
+          "flip": true,
+          "map": {
+            "sourceX": 1,
+            "sourceY": 3,
+            "windowX": 0,
+            "windowY": 3
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "C",
+          "source": "Q",
+          "flip": false,
+          "map": {
+            "sourceX": 0,
+            "sourceY": 3,
+            "windowX": 0,
+            "windowY": 3
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 7,
+      "y": 3,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "C",
+          "source": "Q",
+          "flip": false,
+          "map": {
+            "sourceX": 1,
+            "sourceY": 3,
+            "windowX": 1,
+            "windowY": 3
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 8,
+      "y": 3,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "C",
+          "source": "Q",
+          "flip": false,
+          "map": {
+            "sourceX": 2,
+            "sourceY": 3,
+            "windowX": 2,
+            "windowY": 3
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 9,
+      "y": 3,
+      "covered": true,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": [
+        {
+          "machine": "C",
+          "source": "Q",
+          "flip": false,
+          "map": {
+            "sourceX": 3,
+            "sourceY": 3,
+            "windowX": 3,
+            "windowY": 3
+          },
+          "codes": [
+            0,
+            0,
+            0
+          ],
+          "lights": [
+            "0",
+            "0",
+            "0"
+          ],
+          "black": "0",
+          "fullIncrement": "1/2",
+          "error": null
+        }
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 7,
+      "y": 4,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 8,
+      "y": 4,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 9,
+      "y": 4,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 6,
+      "y": 5,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 7,
+      "y": 5,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 8,
+      "y": 5,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 9,
+      "y": 5,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 6,
+      "y": 6,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 7,
+      "y": 6,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 8,
+      "y": 6,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 9,
+      "y": 6,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 6,
+      "y": 7,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 7,
+      "y": 7,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 8,
+      "y": 7,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    },
+    {
+      "x": 9,
+      "y": 7,
+      "covered": false,
+      "target": [
+        "0",
+        "0",
+        "0"
+      ],
+      "measured": [
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": true,
+      "contributions": []
+    }
+  ],
+  "violations": [],
+  "receivedCodes": {
+    "P": {
+      "size": {
+        "width": 6,
+        "height": 4
+      },
+      "window": {
+        "x": 1,
+        "y": 0,
+        "width": 4,
+        "height": 4
+      },
+      "windowFirstRow": [
+        {
+          "windowX": 0,
+          "sourceX": 1,
+          "sourceY": 0,
+          "rgb": [
+            255,
+            0,
+            0
+          ]
+        },
+        {
+          "windowX": 1,
+          "sourceX": 2,
+          "sourceY": 0,
+          "rgb": [
+            255,
+            0,
+            0
+          ]
+        },
+        {
+          "windowX": 2,
+          "sourceX": 3,
+          "sourceY": 0,
+          "rgb": [
+            255,
+            0,
+            0
+          ]
+        },
+        {
+          "windowX": 3,
+          "sourceX": 4,
+          "sourceY": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "sourceFirstRow": [
+        {
+          "x": 0,
+          "y": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "rgb": [
+            255,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "rgb": [
+            255,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 3,
+          "y": 0,
+          "rgb": [
+            255,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 4,
+          "y": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 5,
+          "y": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "codeCensus": {
+        "R": [
+          {
+            "code": 0,
+            "count": 21
+          },
+          {
+            "code": 255,
+            "count": 3
+          }
+        ],
+        "G": [
+          {
+            "code": 0,
+            "count": 24
+          }
+        ],
+        "B": [
+          {
+            "code": 0,
+            "count": 24
+          }
+        ]
+      }
+    },
+    "Q": {
+      "size": {
+        "width": 5,
+        "height": 4
+      },
+      "window": {
+        "x": 0,
+        "y": 0,
+        "width": 4,
+        "height": 4
+      },
+      "windowFirstRow": [
+        {
+          "windowX": 0,
+          "sourceX": 0,
+          "sourceY": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "windowX": 1,
+          "sourceX": 1,
+          "sourceY": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "windowX": 2,
+          "sourceX": 2,
+          "sourceY": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "windowX": 3,
+          "sourceX": 3,
+          "sourceY": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "sourceFirstRow": [
+        {
+          "x": 0,
+          "y": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 3,
+          "y": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 4,
+          "y": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "codeCensus": {
+        "R": [
+          {
+            "code": 0,
+            "count": 20
+          }
+        ],
+        "G": [
+          {
+            "code": 0,
+            "count": 20
+          }
+        ],
+        "B": [
+          {
+            "code": 0,
+            "count": 20
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "checkCellCount": 80,
+    "violationCount": 0,
+    "maxAbsError": "0",
+    "enabledRouteCount": 2,
+    "selectedConnectionCount": 3,
+    "machineCount": 3,
+    "sourceDeclaredCount": 3
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "shared-source-wiring",
+  "version": 1,
+  "orderId": "proof-variant-red-1",
+  "selections": [
+    {
+      "machine": "A",
+      "source": "P",
+      "flip": false,
+      "connection": "normal"
+    },
+    {
+      "machine": "B",
+      "source": "P",
+      "flip": true,
+      "connection": "mirror-row-flip"
+    },
+    {
+      "machine": "C",
+      "source": "Q",
+      "flip": false,
+      "connection": "normal"
+    }
+  ],
+  "enabledSources": [
+    "P",
+    "Q"
+  ],
+  "enabledSourceCount": 2
+}

@@ -1,0 +1,444 @@
+{
+  "caseDir": "/workspace/wiring-delivery/cases/07-variant-order1-red-7-4",
+  "orderId": "proof-variant-red-1",
+  "orderTitle": "恢复原接法·仅验首行2·红目标 1（A/B 黑位1/8、满码增量3/4，绿蓝1/4）",
+  "orderOverridden": true,
+  "accepted": false,
+  "verdict": "REJECT_CONFIRM",
+  "rejectReasons": [
+    {
+      "code": "TOLERANCE",
+      "message": "格 (2,0) R 超差：回读 7/4，目标 1，偏差 3/4（容差 0）",
+      "violation": {
+        "x": 2,
+        "y": 0,
+        "channel": "R",
+        "measured": "7/4",
+        "target": "1",
+        "delta": "3/4"
+      }
+    }
+  ],
+  "licenseAudit": [
+    {
+      "machine": "A",
+      "source": "P",
+      "flip": false,
+      "connection": "normal",
+      "licensed": true,
+      "allowed": [
+        "P@正常",
+        "R@正常"
+      ]
+    },
+    {
+      "machine": "B",
+      "source": "P",
+      "flip": true,
+      "connection": "mirror-row-flip",
+      "licensed": true,
+      "allowed": [
+        "P@镜像",
+        "Q@正常"
+      ]
+    },
+    {
+      "machine": "C",
+      "source": "Q",
+      "flip": false,
+      "connection": "normal",
+      "licensed": true,
+      "allowed": [
+        "Q@正常"
+      ]
+    }
+  ],
+  "wiringAudit": {
+    "complete": true,
+    "unknownMachines": [],
+    "unknownSources": [],
+    "duplicateMachines": [],
+    "missingMachines": []
+  },
+  "fileAudit": [
+    {
+      "source": "P",
+      "file": "sources/P.bmp",
+      "exists": true,
+      "declared": {
+        "width": 6,
+        "height": 4
+      },
+      "actual": {
+        "width": 6,
+        "height": 4
+      },
+      "sizeMatch": true,
+      "decoded": true,
+      "error": null
+    },
+    {
+      "source": "Q",
+      "file": "sources/Q.bmp",
+      "exists": true,
+      "declared": {
+        "width": 4,
+        "height": 4
+      },
+      "actual": {
+        "width": 4,
+        "height": 4
+      },
+      "sizeMatch": true,
+      "decoded": true,
+      "error": null
+    }
+  ],
+  "enabledSources": [
+    "P",
+    "Q"
+  ],
+  "enabledSourceCount": 2,
+  "connectionCount": 3,
+  "cells": [
+    {
+      "x": 2,
+      "y": 0,
+      "covered": true,
+      "target": [
+        "1",
+        "1/4",
+        "1/4"
+      ],
+      "measured": [
+        "7/4",
+        "1/4",
+        "1/4"
+      ],
+      "delta": [
+        "3/4",
+        "0",
+        "0"
+      ],
+      "tolerance": "0",
+      "ok": false,
+      "contributions": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false,
+          "map": {
+            "sourceX": 3,
+            "sourceY": 0,
+            "windowX": 2,
+            "windowY": 0
+          },
+          "codes": [
+            255,
+            0,
+            0
+          ],
+          "lights": [
+            "7/8",
+            "1/8",
+            "1/8"
+          ],
+          "black": "1/8",
+          "fullIncrement": "3/4",
+          "error": null
+        },
+        {
+          "machine": "B",
+          "source": "P",
+          "flip": true,
+          "map": {
+            "sourceX": 4,
+            "sourceY": 0,
+            "windowX": 3,
+            "windowY": 0
+          },
+          "codes": [
+            255,
+            0,
+            0
+          ],
+          "lights": [
+            "7/8",
+            "1/8",
+            "1/8"
+          ],
+          "black": "1/8",
+          "fullIncrement": "3/4",
+          "error": null
+        }
+      ]
+    }
+  ],
+  "violations": [
+    {
+      "x": 2,
+      "y": 0,
+      "channel": "R",
+      "measured": "7/4",
+      "target": "1",
+      "delta": "3/4"
+    }
+  ],
+  "receivedCodes": {
+    "P": {
+      "size": {
+        "width": 6,
+        "height": 4
+      },
+      "window": {
+        "x": 1,
+        "y": 0,
+        "width": 4,
+        "height": 4
+      },
+      "windowFirstRow": [
+        {
+          "windowX": 0,
+          "sourceX": 1,
+          "sourceY": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "windowX": 1,
+          "sourceX": 2,
+          "sourceY": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "windowX": 2,
+          "sourceX": 3,
+          "sourceY": 0,
+          "rgb": [
+            255,
+            0,
+            0
+          ]
+        },
+        {
+          "windowX": 3,
+          "sourceX": 4,
+          "sourceY": 0,
+          "rgb": [
+            255,
+            0,
+            0
+          ]
+        }
+      ],
+      "sourceFirstRow": [
+        {
+          "x": 0,
+          "y": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 3,
+          "y": 0,
+          "rgb": [
+            255,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 4,
+          "y": 0,
+          "rgb": [
+            255,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 5,
+          "y": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "codeCensus": {
+        "R": [
+          {
+            "code": 0,
+            "count": 22
+          },
+          {
+            "code": 255,
+            "count": 2
+          }
+        ],
+        "G": [
+          {
+            "code": 0,
+            "count": 24
+          }
+        ],
+        "B": [
+          {
+            "code": 0,
+            "count": 24
+          }
+        ]
+      }
+    },
+    "Q": {
+      "size": {
+        "width": 4,
+        "height": 4
+      },
+      "window": {
+        "x": 0,
+        "y": 0,
+        "width": 4,
+        "height": 4
+      },
+      "windowFirstRow": [
+        {
+          "windowX": 0,
+          "sourceX": 0,
+          "sourceY": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "windowX": 1,
+          "sourceX": 1,
+          "sourceY": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "windowX": 2,
+          "sourceX": 2,
+          "sourceY": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "windowX": 3,
+          "sourceX": 3,
+          "sourceY": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "sourceFirstRow": [
+        {
+          "x": 0,
+          "y": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 3,
+          "y": 0,
+          "rgb": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "codeCensus": {
+        "R": [
+          {
+            "code": 0,
+            "count": 16
+          }
+        ],
+        "G": [
+          {
+            "code": 0,
+            "count": 16
+          }
+        ],
+        "B": [
+          {
+            "code": 0,
+            "count": 16
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "checkCellCount": 1,
+    "violationCount": 1,
+    "maxAbsError": "3/4",
+    "enabledRouteCount": 2,
+    "selectedConnectionCount": 3,
+    "machineCount": 3,
+    "sourceDeclaredCount": 3
+  }
+}

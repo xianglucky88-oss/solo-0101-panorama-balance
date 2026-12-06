@@ -1,0 +1,31 @@
+{
+  "kind": "shared-source-wiring",
+  "version": 1,
+  "orderId": "proof-b-p-normal",
+  "selections": [
+    {
+      "machine": "A",
+      "source": "R",
+      "flip": false,
+      "connection": "normal"
+    },
+    {
+      "machine": "B",
+      "source": "P",
+      "flip": false,
+      "connection": "normal"
+    },
+    {
+      "machine": "C",
+      "source": "Q",
+      "flip": false,
+      "connection": "normal"
+    }
+  ],
+  "enabledSources": [
+    "P",
+    "Q",
+    "R"
+  ],
+  "enabledSourceCount": 3
+}

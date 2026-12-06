@@ -1,0 +1,183 @@
+{
+  "key": "06-no-a-r-no-solution",
+  "orderId": "proof-no-a-r",
+  "title": "变异单·B 接 P 不镜像且取消 A 接 R（应无解停交）",
+  "solved": false,
+  "reason": "所有许可接线与码分配均无法满足指定格目标，按规则无解停交",
+  "candidates": [
+    {
+      "index": 0,
+      "wiring": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false
+        },
+        {
+          "machine": "B",
+          "source": "P",
+          "flip": false
+        },
+        {
+          "machine": "C",
+          "source": "Q",
+          "flip": false
+        }
+      ],
+      "wiringText": "A→P(正常) | B→P(正常) | C→Q(正常)",
+      "enabledSources": [
+        "P",
+        "Q"
+      ],
+      "feasible": false,
+      "infeasible": {
+        "channel": "R",
+        "variables": 8,
+        "assignmentsTried": 256,
+        "sampleErrors": [
+          {
+            "cellIndex": 0,
+            "x": 0,
+            "y": 0,
+            "channel": "R",
+            "measured": "0",
+            "target": "1/2",
+            "delta": "1/2"
+          },
+          {
+            "cellIndex": 1,
+            "x": 1,
+            "y": 0,
+            "channel": "R",
+            "measured": "0",
+            "target": "1/2",
+            "delta": "1/2"
+          },
+          {
+            "cellIndex": 2,
+            "x": 2,
+            "y": 0,
+            "channel": "R",
+            "measured": "0",
+            "target": "1/2",
+            "delta": "1/2"
+          },
+          {
+            "cellIndex": 3,
+            "x": 3,
+            "y": 0,
+            "channel": "R",
+            "measured": "0",
+            "target": "1/2",
+            "delta": "1/2"
+          },
+          {
+            "cellIndex": 4,
+            "x": 4,
+            "y": 0,
+            "channel": "R",
+            "measured": "0",
+            "target": "1/2",
+            "delta": "1/2"
+          },
+          {
+            "cellIndex": 5,
+            "x": 5,
+            "y": 0,
+            "channel": "R",
+            "measured": "0",
+            "target": "1/2",
+            "delta": "1/2"
+          }
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "wiring": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false
+        },
+        {
+          "machine": "B",
+          "source": "Q",
+          "flip": false
+        },
+        {
+          "machine": "C",
+          "source": "Q",
+          "flip": false
+        }
+      ],
+      "wiringText": "A→P(正常) | B→Q(正常) | C→Q(正常)",
+      "enabledSources": [
+        "P",
+        "Q"
+      ],
+      "feasible": false,
+      "infeasible": {
+        "channel": "R",
+        "variables": 8,
+        "assignmentsTried": 256,
+        "sampleErrors": [
+          {
+            "cellIndex": 0,
+            "x": 0,
+            "y": 0,
+            "channel": "R",
+            "measured": "0",
+            "target": "1/2",
+            "delta": "1/2"
+          },
+          {
+            "cellIndex": 1,
+            "x": 1,
+            "y": 0,
+            "channel": "R",
+            "measured": "0",
+            "target": "1/2",
+            "delta": "1/2"
+          },
+          {
+            "cellIndex": 2,
+            "x": 2,
+            "y": 0,
+            "channel": "R",
+            "measured": "0",
+            "target": "1/2",
+            "delta": "1/2"
+          },
+          {
+            "cellIndex": 3,
+            "x": 3,
+            "y": 0,
+            "channel": "R",
+            "measured": "0",
+            "target": "1/2",
+            "delta": "1/2"
+          },
+          {
+            "cellIndex": 4,
+            "x": 4,
+            "y": 0,
+            "channel": "R",
+            "measured": "0",
+            "target": "1/2",
+            "delta": "1/2"
+          },
+          {
+            "cellIndex": 5,
+            "x": 5,
+            "y": 0,
+            "channel": "R",
+            "measured": "0",
+            "target": "1/2",
+            "delta": "1/2"
+          }
+        ]
+      }
+    }
+  ]
+}

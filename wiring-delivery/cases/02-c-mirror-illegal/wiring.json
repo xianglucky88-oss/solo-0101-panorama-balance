@@ -1,0 +1,22 @@
+{
+  "kind": "shared-source-wiring",
+  "version": 1,
+  "orderId": "proof-main",
+  "selections": [
+    {
+      "machine": "A",
+      "source": "P",
+      "flip": false
+    },
+    {
+      "machine": "B",
+      "source": "P",
+      "flip": true
+    },
+    {
+      "machine": "C",
+      "source": "Q",
+      "flip": true
+    }
+  ]
+}

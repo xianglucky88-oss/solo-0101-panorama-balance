@@ -1,0 +1,40 @@
+{
+  "enabledSources": [
+    "P",
+    "Q"
+  ],
+  "wiring": [
+    {
+      "machine": "A",
+      "source": "P",
+      "flip": false
+    },
+    {
+      "machine": "B",
+      "source": "P",
+      "flip": true
+    },
+    {
+      "machine": "C",
+      "source": "Q",
+      "flip": false
+    }
+  ],
+  "maxAbsError": "0",
+  "writtenNonZero": [
+    {
+      "source": "P",
+      "x": 3,
+      "y": 0,
+      "channel": "R",
+      "code": 255
+    },
+    {
+      "source": "P",
+      "x": 4,
+      "y": 0,
+      "channel": "R",
+      "code": 255
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "enabledSources": [
+    "P",
+    "Q",
+    "R"
+  ],
+  "wiring": [
+    {
+      "machine": "A",
+      "source": "R",
+      "flip": false
+    },
+    {
+      "machine": "B",
+      "source": "P",
+      "flip": false
+    },
+    {
+      "machine": "C",
+      "source": "Q",
+      "flip": false
+    }
+  ],
+  "maxAbsError": "0",
+  "writtenNonZero": [
+    {
+      "source": "P",
+      "x": 1,
+      "y": 0,
+      "channel": "R",
+      "code": 255
+    },
+    {
+      "source": "P",
+      "x": 2,
+      "y": 0,
+      "channel": "R",
+      "code": 255
+    },
+    {
+      "source": "P",
+      "x": 3,
+      "y": 0,
+      "channel": "R",
+      "code": 255
+    },
+    {
+      "source": "P",
+      "x": 4,
+      "y": 0,
+      "channel": "R",
+      "code": 255
+    },
+    {
+      "source": "R",
+      "x": 0,
+      "y": 0,
+      "channel": "R",
+      "code": 255
+    },
+    {
+      "source": "R",
+      "x": 1,
+      "y": 0,
+      "channel": "R",
+      "code": 255
+    }
+  ],
+  "search": [
+    {
+      "channel": "R",
+      "variables": 12,
+      "assignmentsTried": 784
+    },
+    {
+      "channel": "G",
+      "variables": 12,
+      "assignmentsTried": 1
+    },
+    {
+      "channel": "B",
+      "variables": 12,
+      "assignmentsTried": 1
+    }
+  ]
+}

@@ -1,0 +1,1302 @@
+{
+  "title": "共享源光机接线交件·校样套件报告",
+  "entry": "npm run wiring",
+  "summary": {
+    "scenarioCount": 11,
+    "passed": 11,
+    "failed": 0,
+    "baseDeliveryAccepted": true,
+    "baseEnabledSources": [
+      "P",
+      "Q"
+    ],
+    "baseMaxAbsError": "0",
+    "ordinaryChecksOk": true
+  },
+  "base": {
+    "orderId": "proof-main",
+    "wiring": {
+      "kind": "shared-source-wiring",
+      "version": 1,
+      "orderId": "proof-main",
+      "selections": [
+        {
+          "machine": "A",
+          "source": "P",
+          "flip": false,
+          "connection": "normal"
+        },
+        {
+          "machine": "B",
+          "source": "P",
+          "flip": true,
+          "connection": "mirror-row-flip"
+        },
+        {
+          "machine": "C",
+          "source": "Q",
+          "flip": false,
+          "connection": "normal"
+        }
+      ],
+      "enabledSources": [
+        "P",
+        "Q"
+      ],
+      "enabledSourceCount": 2
+    },
+    "readbackSummary": {
+      "checkCellCount": 80,
+      "violationCount": 0,
+      "maxAbsError": "0",
+      "enabledRouteCount": 2,
+      "selectedConnectionCount": 3,
+      "machineCount": 3,
+      "sourceDeclaredCount": 3
+    },
+    "licenseAudit": [
+      {
+        "machine": "A",
+        "source": "P",
+        "flip": false,
+        "connection": "normal",
+        "licensed": true,
+        "allowed": [
+          "P@正常",
+          "R@正常"
+        ]
+      },
+      {
+        "machine": "B",
+        "source": "P",
+        "flip": true,
+        "connection": "mirror-row-flip",
+        "licensed": true,
+        "allowed": [
+          "P@镜像",
+          "Q@正常"
+        ]
+      },
+      {
+        "machine": "C",
+        "source": "Q",
+        "flip": false,
+        "connection": "normal",
+        "licensed": true,
+        "allowed": [
+          "Q@正常"
+        ]
+      }
+    ],
+    "fileAudit": [
+      {
+        "source": "P",
+        "file": "sources/P.bmp",
+        "exists": true,
+        "declared": {
+          "width": 6,
+          "height": 4
+        },
+        "actual": {
+          "width": 6,
+          "height": 4
+        },
+        "sizeMatch": true,
+        "decoded": true,
+        "error": null
+      },
+      {
+        "source": "Q",
+        "file": "sources/Q.bmp",
+        "exists": true,
+        "declared": {
+          "width": 4,
+          "height": 4
+        },
+        "actual": {
+          "width": 4,
+          "height": 4
+        },
+        "sizeMatch": true,
+        "decoded": true,
+        "error": null
+      }
+    ],
+    "receivedCodes": {
+      "P": {
+        "size": {
+          "width": 6,
+          "height": 4
+        },
+        "window": {
+          "x": 1,
+          "y": 0,
+          "width": 4,
+          "height": 4
+        },
+        "windowFirstRow": [
+          {
+            "windowX": 0,
+            "sourceX": 1,
+            "sourceY": 0,
+            "rgb": [
+              255,
+              0,
+              0
+            ]
+          },
+          {
+            "windowX": 1,
+            "sourceX": 2,
+            "sourceY": 0,
+            "rgb": [
+              255,
+              0,
+              0
+            ]
+          },
+          {
+            "windowX": 2,
+            "sourceX": 3,
+            "sourceY": 0,
+            "rgb": [
+              255,
+              0,
+              0
+            ]
+          },
+          {
+            "windowX": 3,
+            "sourceX": 4,
+            "sourceY": 0,
+            "rgb": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "sourceFirstRow": [
+          {
+            "x": 0,
+            "y": 0,
+            "rgb": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "rgb": [
+              255,
+              0,
+              0
+            ]
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "rgb": [
+              255,
+              0,
+              0
+            ]
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "rgb": [
+              255,
+              0,
+              0
+            ]
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "rgb": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "rgb": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "codeCensus": {
+          "R": [
+            {
+              "code": 0,
+              "count": 21
+            },
+            {
+              "code": 255,
+              "count": 3
+            }
+          ],
+          "G": [
+            {
+              "code": 0,
+              "count": 24
+            }
+          ],
+          "B": [
+            {
+              "code": 0,
+              "count": 24
+            }
+          ]
+        }
+      },
+      "Q": {
+        "size": {
+          "width": 4,
+          "height": 4
+        },
+        "window": {
+          "x": 0,
+          "y": 0,
+          "width": 4,
+          "height": 4
+        },
+        "windowFirstRow": [
+          {
+            "windowX": 0,
+            "sourceX": 0,
+            "sourceY": 0,
+            "rgb": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "windowX": 1,
+            "sourceX": 1,
+            "sourceY": 0,
+            "rgb": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "windowX": 2,
+            "sourceX": 2,
+            "sourceY": 0,
+            "rgb": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "windowX": 3,
+            "sourceX": 3,
+            "sourceY": 0,
+            "rgb": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "sourceFirstRow": [
+          {
+            "x": 0,
+            "y": 0,
+            "rgb": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "rgb": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "rgb": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "rgb": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "codeCensus": {
+          "R": [
+            {
+              "code": 0,
+              "count": 16
+            }
+          ],
+          "G": [
+            {
+              "code": 0,
+              "count": 16
+            }
+          ],
+          "B": [
+            {
+              "code": 0,
+              "count": 16
+            }
+          ]
+        }
+      }
+    },
+    "candidateTrace": [
+      {
+        "index": 0,
+        "wiringText": "A→P(正常) | B→P(逐行镜像) | C→Q(正常)",
+        "enabledSources": [
+          "P",
+          "Q"
+        ],
+        "feasible": true,
+        "infeasible": null
+      },
+      {
+        "index": 1,
+        "wiringText": "A→P(正常) | B→Q(正常) | C→Q(正常)",
+        "enabledSources": [
+          "P",
+          "Q"
+        ],
+        "feasible": false,
+        "infeasible": {
+          "channel": "R",
+          "variables": 8,
+          "assignmentsTried": 256,
+          "sampleErrors": [
+            {
+              "cellIndex": 0,
+              "x": 0,
+              "y": 0,
+              "channel": "R",
+              "measured": "0",
+              "target": "1/2",
+              "delta": "1/2"
+            },
+            {
+              "cellIndex": 1,
+              "x": 1,
+              "y": 0,
+              "channel": "R",
+              "measured": "0",
+              "target": "1/2",
+              "delta": "1/2"
+            },
+            {
+              "cellIndex": 2,
+              "x": 2,
+              "y": 0,
+              "channel": "R",
+              "measured": "0",
+              "target": "1/2",
+              "delta": "1/2"
+            },
+            {
+              "cellIndex": 3,
+              "x": 3,
+              "y": 0,
+              "channel": "R",
+              "measured": "0",
+              "target": "1/2",
+              "delta": "1/2"
+            },
+            {
+              "cellIndex": 4,
+              "x": 4,
+              "y": 0,
+              "channel": "R",
+              "measured": "0",
+              "target": "1/2",
+              "delta": "1/2"
+            },
+            {
+              "cellIndex": 5,
+              "x": 5,
+              "y": 0,
+              "channel": "R",
+              "measured": "0",
+              "target": "1/2",
+              "delta": "1/2"
+            }
+          ]
+        }
+      },
+      {
+        "index": 2,
+        "wiringText": "A→R(正常) | B→P(逐行镜像) | C→Q(正常)",
+        "enabledSources": [
+          "P",
+          "Q",
+          "R"
+        ],
+        "feasible": true,
+        "infeasible": null
+      },
+      {
+        "index": 3,
+        "wiringText": "A→R(正常) | B→Q(正常) | C→Q(正常)",
+        "enabledSources": [
+          "Q",
+          "R"
+        ],
+        "feasible": false,
+        "infeasible": {
+          "channel": "R",
+          "variables": 8,
+          "assignmentsTried": 256,
+          "sampleErrors": [
+            {
+              "cellIndex": 0,
+              "x": 0,
+              "y": 0,
+              "channel": "R",
+              "measured": "0",
+              "target": "1/2",
+              "delta": "1/2"
+            },
+            {
+              "cellIndex": 1,
+              "x": 1,
+              "y": 0,
+              "channel": "R",
+              "measured": "0",
+              "target": "1/2",
+              "delta": "1/2"
+            },
+            {
+              "cellIndex": 2,
+              "x": 2,
+              "y": 0,
+              "channel": "R",
+              "measured": "0",
+              "target": "1/2",
+              "delta": "1/2"
+            },
+            {
+              "cellIndex": 3,
+              "x": 3,
+              "y": 0,
+              "channel": "R",
+              "measured": "0",
+              "target": "1/2",
+              "delta": "1/2"
+            },
+            {
+              "cellIndex": 4,
+              "x": 4,
+              "y": 0,
+              "channel": "R",
+              "measured": "0",
+              "target": "1/2",
+              "delta": "1/2"
+            },
+            {
+              "cellIndex": 5,
+              "x": 5,
+              "y": 0,
+              "channel": "R",
+              "measured": "0",
+              "target": "1/2",
+              "delta": "1/2"
+            }
+          ]
+        }
+      }
+    ],
+    "cellRow0": [
+      {
+        "x": 0,
+        "target": [
+          "1/2",
+          "0",
+          "0"
+        ],
+        "measured": [
+          "1/2",
+          "0",
+          "0"
+        ],
+        "delta": [
+          "0",
+          "0",
+          "0"
+        ],
+        "ok": true
+      },
+      {
+        "x": 1,
+        "target": [
+          "1/2",
+          "0",
+          "0"
+        ],
+        "measured": [
+          "1/2",
+          "0",
+          "0"
+        ],
+        "delta": [
+          "0",
+          "0",
+          "0"
+        ],
+        "ok": true
+      },
+      {
+        "x": 2,
+        "target": [
+          "1/2",
+          "0",
+          "0"
+        ],
+        "measured": [
+          "1/2",
+          "0",
+          "0"
+        ],
+        "delta": [
+          "0",
+          "0",
+          "0"
+        ],
+        "ok": true
+      },
+      {
+        "x": 3,
+        "target": [
+          "1/2",
+          "0",
+          "0"
+        ],
+        "measured": [
+          "1/2",
+          "0",
+          "0"
+        ],
+        "delta": [
+          "0",
+          "0",
+          "0"
+        ],
+        "ok": true
+      },
+      {
+        "x": 4,
+        "target": [
+          "1/2",
+          "0",
+          "0"
+        ],
+        "measured": [
+          "1/2",
+          "0",
+          "0"
+        ],
+        "delta": [
+          "0",
+          "0",
+          "0"
+        ],
+        "ok": true
+      },
+      {
+        "x": 5,
+        "target": [
+          "1/2",
+          "0",
+          "0"
+        ],
+        "measured": [
+          "1/2",
+          "0",
+          "0"
+        ],
+        "delta": [
+          "0",
+          "0",
+          "0"
+        ],
+        "ok": true
+      },
+      {
+        "x": 6,
+        "target": [
+          "0",
+          "0",
+          "0"
+        ],
+        "measured": [
+          "0",
+          "0",
+          "0"
+        ],
+        "delta": [
+          "0",
+          "0",
+          "0"
+        ],
+        "ok": true
+      },
+      {
+        "x": 7,
+        "target": [
+          "0",
+          "0",
+          "0"
+        ],
+        "measured": [
+          "0",
+          "0",
+          "0"
+        ],
+        "delta": [
+          "0",
+          "0",
+          "0"
+        ],
+        "ok": true
+      },
+      {
+        "x": 8,
+        "target": [
+          "0",
+          "0",
+          "0"
+        ],
+        "measured": [
+          "0",
+          "0",
+          "0"
+        ],
+        "delta": [
+          "0",
+          "0",
+          "0"
+        ],
+        "ok": true
+      },
+      {
+        "x": 9,
+        "target": [
+          "0",
+          "0",
+          "0"
+        ],
+        "measured": [
+          "0",
+          "0",
+          "0"
+        ],
+        "delta": [
+          "0",
+          "0",
+          "0"
+        ],
+        "ok": true
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "00-base-delivery",
+      "title": "原工单：最少源 [P,Q] 接线并交件回读",
+      "dir": "wiring-delivery",
+      "pass": true,
+      "accepted": true,
+      "verdict": "PASS_CONFIRM",
+      "checks": [
+        {
+          "name": "求解成功",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "选定接线 = A→P正常 / B→P镜像 / C→Q正常",
+          "pass": true,
+          "detail": "A:P:false,B:P:true,C:Q:false"
+        },
+        {
+          "name": "启用源恰为 [P,Q]（最少 2 路；C 强制 Q）",
+          "pass": true,
+          "detail": "[\"P\",\"Q\"]"
+        },
+        {
+          "name": "回读判定 accepted=true",
+          "pass": true,
+          "detail": "PASS_CONFIRM"
+        },
+        {
+          "name": "80 个指定格零超差",
+          "pass": true,
+          "detail": "violations=0"
+        },
+        {
+          "name": "最大精确偏差为 0",
+          "pass": true,
+          "detail": "0"
+        },
+        {
+          "name": "三条接法全部在许可列表内",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "P/Q 位图存在且尺寸与定尺寸一致",
+          "pass": true,
+          "detail": "[{\"s\":\"P\",\"actual\":{\"width\":6,\"height\":4},\"match\":true},{\"s\":\"Q\",\"actual\":{\"width\":4,\"height\":4},\"match\":true}]"
+        },
+        {
+          "name": "BMP 签名 BM（sources/P.bmp）",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "24 位（偏移28=24，sources/P.bmp）",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "未压缩 BI_RGB（sources/P.bmp）",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "宽度=6（sources/P.bmp）",
+          "pass": true,
+          "detail": "6"
+        },
+        {
+          "name": "高度=4（sources/P.bmp）",
+          "pass": true,
+          "detail": "4"
+        },
+        {
+          "name": "BMP 签名 BM（sources/Q.bmp）",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "24 位（偏移28=24，sources/Q.bmp）",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "未压缩 BI_RGB（sources/Q.bmp）",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "宽度=4（sources/Q.bmp）",
+          "pass": true,
+          "detail": "4"
+        },
+        {
+          "name": "高度=4（sources/Q.bmp）",
+          "pass": true,
+          "detail": "4"
+        },
+        {
+          "name": "P 窗口首行前两格必满红",
+          "pass": true,
+          "detail": "窗口首行红码=[255,255,255,0]"
+        },
+        {
+          "name": "P 后两格恰有一格满红（题面允许任一）",
+          "pass": true,
+          "detail": "窗口首行红码=[255,255,255,0]"
+        },
+        {
+          "name": "Q 为全黑（仅码 0）但随 C 接线启用",
+          "pass": true,
+          "detail": "[{\"code\":0,\"count\":16}]"
+        },
+        {
+          "name": "每源可调像素 4 ≤ 12、码种 ≤ 4（含零）",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "幕 (2,0)/(3,0) 回读红均为 1/2（两像素各半光相加）",
+          "pass": true,
+          "detail": "(2,0)=1/2 (3,0)=1/2"
+        },
+        {
+          "name": "幕 (6,0) 经 C→Q 回读红为 0（共享 Q 不泄漏）",
+          "pass": true,
+          "detail": "0"
+        },
+        {
+          "name": "穷举确认存在 3 路 [P,Q,R] 备选但最少解为 2 路",
+          "pass": true,
+          "detail": "可行接线=0:[P,Q] 2:[P,Q,R]"
+        }
+      ],
+      "detailLines": [
+        "实际接线：A→P（正常）；B→P（镜像）；C→Q（正常）",
+        "P 窗口首行回读红码（窗口格 m0..m3）：[255, 255, 255, 0]；源全首行红码：[0, 255, 255, 255, 0, 0]",
+        "首行幕格回读红：x0..9 = [1/2, 1/2, 1/2, 1/2, 1/2, 1/2, 0, 0, 0, 0]",
+        "启用路数：2（P、Q）；接线选择数：3"
+      ]
+    },
+    {
+      "key": "01-both-last-full",
+      "title": "把 P 后两格都写满回读：幕 2、3 红为 1 而其余达标",
+      "dir": "wiring-delivery/cases/01-both-last-full",
+      "pass": true,
+      "accepted": false,
+      "verdict": "REJECT_CONFIRM",
+      "checks": [
+        {
+          "name": "核验结论为拒绝确认",
+          "pass": true,
+          "detail": "REJECT_CONFIRM"
+        },
+        {
+          "name": "拒绝原因全部为 TOLERANCE（许可/文件均正常）",
+          "pass": true,
+          "detail": "TOLERANCE,TOLERANCE"
+        },
+        {
+          "name": "超差项恰为 (2,0)R、(3,0)R",
+          "pass": true,
+          "detail": "(2,0,R) (3,0,R)"
+        },
+        {
+          "name": "幕 2、3 回读红均为 1",
+          "pass": true,
+          "detail": "(2)=1 (3)=1"
+        },
+        {
+          "name": "目标 1/2、偏差 1/2",
+          "pass": true,
+          "detail": "target=1/2 delta=1/2"
+        },
+        {
+          "name": "其余 78 格全部达标",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "(2,0) 两条贡献各为满码半光 1/2（A 读 P(3,0)、镜像 B 读 P(4,0)）",
+          "pass": true,
+          "detail": "A:1/2+B:1/2"
+        }
+      ],
+      "detailLines": [
+        "回读超差：幕(2,0)R 实测 1 / 目标 1/2 / 偏差 1/2；幕(3,0)R 实测 1 / 目标 1/2 / 偏差 1/2",
+        "幕首行 x0..9 回读红：[1/2, 1/2, 1, 1, 1/2, 1/2, 0, 0, 0, 0]"
+      ]
+    },
+    {
+      "key": "02-c-mirror-illegal",
+      "title": "C 改镜像接 Q：光仍相等，但接法不许可须报违规",
+      "dir": "wiring-delivery/cases/02-c-mirror-illegal",
+      "pass": true,
+      "accepted": false,
+      "verdict": "REJECT_CONFIRM",
+      "checks": [
+        {
+          "name": "核验结论为拒绝确认",
+          "pass": true,
+          "detail": "REJECT_CONFIRM"
+        },
+        {
+          "name": "报出 LICENSE_NOT_ALLOWED 且指明 C→Q 镜像",
+          "pass": true,
+          "detail": "接法不许可：光机 C → 源 Q（逐行左右镜像）不在许可列表 [Q@正常]"
+        },
+        {
+          "name": "许可审计中 C 不许可、允许列表仅 Q@正常",
+          "pass": true,
+          "detail": "{\"machine\":\"C\",\"source\":\"Q\",\"flip\":true,\"connection\":\"mirror-row-flip\",\"licensed\":false,\"allowed\":[\"Q@正常\"]}"
+        },
+        {
+          "name": "光度仍全部达标（Q 全黑，镜像等光）",
+          "pass": true,
+          "detail": "violations=0"
+        },
+        {
+          "name": "文件审计正常（P/Q 尺寸相符）",
+          "pass": true,
+          "detail": ""
+        }
+      ],
+      "detailLines": [
+        "许可审计：A→P@正常=许可；B→P@镜像=许可；C→Q@镜像=不许可",
+        "尽管回读 80 格零超差，仍因“接法不许可”拒绝确认——合规先于光度。"
+      ]
+    },
+    {
+      "key": "03-q-size-5x4",
+      "title": "换 Q 为 5×4 全黑位图：尺寸不符须指明 Q 并拒绝确认",
+      "dir": "wiring-delivery/cases/03-q-size-5x4",
+      "pass": true,
+      "accepted": false,
+      "verdict": "REJECT_CONFIRM",
+      "checks": [
+        {
+          "name": "核验结论为拒绝确认",
+          "pass": true,
+          "detail": "REJECT_CONFIRM"
+        },
+        {
+          "name": "报出 SOURCE_SIZE_MISMATCH 且指明 Q 与 4×4→5×4",
+          "pass": true,
+          "detail": "源 Q 尺寸不符：工单定尺寸 4×4，实际位图 5×4"
+        },
+        {
+          "name": "文件审计记录声明 4×4、实读 5×4、sizeMatch=false",
+          "pass": true,
+          "detail": "{\"declared\":{\"width\":4,\"height\":4},\"actual\":{\"width\":5,\"height\":4}}"
+        },
+        {
+          "name": "无许可违规",
+          "pass": true,
+          "detail": ""
+        }
+      ],
+      "detailLines": [
+        "Q 文件头实读尺寸 5×4，工单定尺寸 4×4；窗口虽只取前 4 列仍判尺寸不符。"
+      ]
+    },
+    {
+      "key": "04-q-missing",
+      "title": "删除 Q 位图：缺图须指明 Q 并拒绝确认",
+      "dir": "wiring-delivery/cases/04-q-missing",
+      "pass": true,
+      "accepted": false,
+      "verdict": "REJECT_CONFIRM",
+      "checks": [
+        {
+          "name": "核验结论为拒绝确认",
+          "pass": true,
+          "detail": "REJECT_CONFIRM"
+        },
+        {
+          "name": "报出 SOURCE_MISSING 且指明 Q/sources/Q.bmp",
+          "pass": true,
+          "detail": "启用源 Q 缺少 24 位 BMP：sources/Q.bmp"
+        },
+        {
+          "name": "文件审计 Q exists=false",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "P 仍可正常解码",
+          "pass": true,
+          "detail": ""
+        }
+      ],
+      "detailLines": [
+        "接线仍引用 Q（C 仅能接 Q），但 sources/Q.bmp 不存在 → 缺图拒验。"
+      ]
+    },
+    {
+      "key": "05-b-normal-p",
+      "title": "原工单改 B 接 P 不镜像：求解须启 P/Q/R 三路并回读达标",
+      "dir": "wiring-delivery/cases/05-b-normal-p",
+      "pass": true,
+      "accepted": true,
+      "verdict": "PASS_CONFIRM",
+      "checks": [
+        {
+          "name": "求解成功",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "启用源为 [P,Q,R] 三路",
+          "pass": true,
+          "detail": "[\"P\",\"Q\",\"R\"]"
+        },
+        {
+          "name": "接线为 A→R正常、B→P正常（不镜像）、C→Q正常",
+          "pass": true,
+          "detail": "A=R:false;B=P:false;C=Q:false"
+        },
+        {
+          "name": "落盘回读 accepted=true 且零超差",
+          "pass": true,
+          "detail": "PASS_CONFIRM maxErr=0 violations=0"
+        },
+        {
+          "name": "三条接法均许可",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "A→P 与 B→P 不镜像的组合被精确证明无解（共享 P 像素方程矛盾）",
+          "pass": true,
+          "detail": "{\"cellIndex\":0,\"x\":0,\"y\":0,\"channel\":\"R\",\"measured\":\"0\",\"target\":\"1/2\",\"delta\":\"1/2\"}"
+        },
+        {
+          "name": "唯一可行接线即 3 路 [P,Q,R]",
+          "pass": true,
+          "detail": "A→R(正常) | B→P(正常) | C→Q(正常)"
+        }
+      ],
+      "detailLines": [
+        "求解接线：A→R(正常)；B→P(正常)；C→Q(正常)",
+        "A→P+B→P正常时：幕 x0 强制 P m0 满、x1 强制 m1 满；重叠 x2 中 B 读到的 m0 已带 1/2，迫使 A 侧 m2=0，而 x4 仅由 B 读 m2 且要求 1/2 —— 同一像素矛盾，故 A 必须改接 R。",
+        "回读首行红：x0..9 = [1/2, 1/2, 1/2, 1/2, 1/2, 1/2, 0, 0, 0, 0]"
+      ]
+    },
+    {
+      "key": "06-no-a-r-no-solution",
+      "title": "在 05 基础上取消 A 接 R：无解，停交并留 NO_SOLUTION",
+      "dir": "wiring-delivery/cases/06-no-a-r",
+      "pass": true,
+      "accepted": null,
+      "verdict": "NO_SOLUTION_STOP",
+      "checks": [
+        {
+          "name": "求解器判定无解 ok=false",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "A 仅 P 后共 2 条候选（B=P正常 或 B=Q正常），全部不可行",
+          "pass": true,
+          "detail": "[{\"t\":\"A→P(正常) | B→P(正常) | C→Q(正常)\",\"f\":false},{\"t\":\"A→P(正常) | B→Q(正常) | C→Q(正常)\",\"f\":false}]"
+        },
+        {
+          "name": "原 05 场景的制胜结构 A→P/B→P正常 在此被证伪（共享 P 像素矛盾）",
+          "pass": true,
+          "detail": "{\"cellIndex\":0,\"x\":0,\"y\":0,\"channel\":\"R\",\"measured\":\"0\",\"target\":\"1/2\",\"delta\":\"1/2\"}"
+        },
+        {
+          "name": "按“无解停交”不产出 wiring.json 与 sources/",
+          "pass": true,
+          "detail": "wiring=false sourcesDir=false"
+        },
+        {
+          "name": "NO_SOLUTION.json 已留档可复查",
+          "pass": true,
+          "detail": ""
+        }
+      ],
+      "detailLines": [
+        "A 被取消 R 许可后只剩正常接 P：A→P 与 B→P 不镜像的共享像素方程矛盾（同 05 场景推导）；B 若改走正常接 Q，则 Q 被 C 共用、幕 6–9 零目标迫使 Q 首行全零，幕 4/5 又得不到 1/2，同样无解。",
+        "处理：停止交件，仅保留 order.json 与 NO_SOLUTION.json 诊断，不生成任何交付 BMP。"
+      ]
+    },
+    {
+      "key": "07-variant-order1-red-7-4",
+      "title": "恢复原接法·仅验首行2·红目标 7/4（A/B 黑位1/8 增量3/4，绿蓝1/4）",
+      "dir": "wiring-delivery/cases/07-variant-order1-red-7-4",
+      "pass": true,
+      "accepted": true,
+      "verdict": "PASS_CONFIRM",
+      "checks": [
+        {
+          "name": "求解成功",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "锁定原接法被采用",
+          "pass": true,
+          "detail": "A:P:false,B:P:true,C:Q:false"
+        },
+        {
+          "name": "仅启用 P/Q 两路",
+          "pass": true,
+          "detail": "[\"P\",\"Q\"]"
+        },
+        {
+          "name": "本单回读 accepted=true",
+          "pass": true,
+          "detail": "PASS_CONFIRM"
+        },
+        {
+          "name": "(2,0) 红回读恰为 7/4",
+          "pass": true,
+          "detail": "实测 7/4"
+        },
+        {
+          "name": "(2,0) 绿/蓝回读恰为 1/4（零码黑位叠加）",
+          "pass": true,
+          "detail": "G=1/4 B=1/4"
+        },
+        {
+          "name": "零超差",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "两条 A/B 路径贡献与码形自洽",
+          "pass": true,
+          "detail": "A:码255→光7/8 + B:码255→光7/8"
+        }
+      ],
+      "detailLines": [
+        "P 窗口首行红码 [m0..m3]=[0, 0, 255, 255]；(2,0) 合成：A:码255→光7/8 + B:码255→光7/8 = 7/4（目标 7/4）",
+        "绿蓝通道 P 像素零码，A/B 各贡献黑位 1/8，合计 1/4。"
+      ]
+    },
+    {
+      "key": "08-variant-order2-red-1",
+      "title": "恢复原接法·仅验首行2·红目标 1（A/B 黑位1/8 增量3/4，绿蓝1/4）",
+      "dir": "wiring-delivery/cases/08-variant-order2-red-1",
+      "pass": true,
+      "accepted": true,
+      "verdict": "PASS_CONFIRM",
+      "checks": [
+        {
+          "name": "求解成功",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "锁定原接法被采用",
+          "pass": true,
+          "detail": "A:P:false,B:P:true,C:Q:false"
+        },
+        {
+          "name": "仅启用 P/Q 两路",
+          "pass": true,
+          "detail": "[\"P\",\"Q\"]"
+        },
+        {
+          "name": "本单回读 accepted=true",
+          "pass": true,
+          "detail": "PASS_CONFIRM"
+        },
+        {
+          "name": "(2,0) 红回读恰为 1",
+          "pass": true,
+          "detail": "实测 1"
+        },
+        {
+          "name": "(2,0) 绿/蓝回读恰为 1/4（零码黑位叠加）",
+          "pass": true,
+          "detail": "G=1/4 B=1/4"
+        },
+        {
+          "name": "零超差",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "两条 A/B 路径贡献与码形自洽",
+          "pass": true,
+          "detail": "A:码255→光7/8 + B:码0→光1/8"
+        }
+      ],
+      "detailLines": [
+        "P 窗口首行红码 [m0..m3]=[0, 0, 255, 0]；(2,0) 合成：A:码255→光7/8 + B:码0→光1/8 = 1（目标 1）",
+        "绿蓝通道 P 像素零码，A/B 各贡献黑位 1/8，合计 1/4。"
+      ]
+    },
+    {
+      "key": "09-crosscheck-v1-artifact-vs-order2",
+      "title": "第一单实交件复验第二单：应报红 7/4 而超差",
+      "dir": "wiring-delivery/cases/07-variant-order1-red-7-4",
+      "pass": true,
+      "accepted": false,
+      "verdict": "REJECT_CONFIRM",
+      "checks": [
+        {
+          "name": "跨单复验结论为拒绝确认",
+          "pass": true,
+          "detail": "REJECT_CONFIRM"
+        },
+        {
+          "name": "唯一超差为 (2,0)R：回读 7/4、第二单目标 1",
+          "pass": true,
+          "detail": "[{\"x\":2,\"y\":0,\"channel\":\"R\",\"measured\":\"7/4\",\"target\":\"1\",\"delta\":\"3/4\"}]"
+        },
+        {
+          "name": "偏差为 3/4",
+          "pass": true,
+          "detail": "3/4"
+        },
+        {
+          "name": "绿蓝仍达标 1/4",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "接线许可与文件尺寸按第二单审计仍全部正常（超差纯属目标不同）",
+          "pass": true,
+          "detail": ""
+        }
+      ],
+      "detailLines": [
+        "被复验位图：cases/07-variant-order1-red-7-4/sources/P.bmp（窗口 m2,m3 双满红）。",
+        "以第二单目标（红=1）回读同一实交件：实测红 7/4，偏差 3/4 → TOLERANCE 拒验，符合题面。"
+      ]
+    },
+    {
+      "key": "10-crosscheck-reverse",
+      "title": "反向补充：第二单实交件复验第一单目标 7/4 同样超差",
+      "dir": "wiring-delivery/cases/08-variant-order2-red-1",
+      "pass": true,
+      "accepted": false,
+      "verdict": "REJECT_CONFIRM",
+      "checks": [
+        {
+          "name": "反向跨单也判拒绝",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "(2,0)R 实测 1、目标 7/4、偏差 3/4",
+          "pass": true,
+          "detail": "[{\"x\":2,\"y\":0,\"channel\":\"R\",\"measured\":\"1\",\"target\":\"7/4\",\"delta\":\"3/4\"}]"
+        }
+      ],
+      "detailLines": [
+        "第二单件 P 窗口仅 m2 满、m3 零（A 满光 7/8 + B 黑位 1/8 = 1），对 7/4 目标欠 3/4。"
+      ]
+    }
+  ],
+  "ordinaryChecks": {
+    "ok": true,
+    "lines": [
+      "OK load",
+      "OK projection",
+      "OK solo",
+      "OK overlap",
+      "OK blackout",
+      "OK limit",
+      "OK gaps",
+      "OK residual",
+      "OK probe",
+      "OK export"
+    ],
+    "output": "OK load\nOK projection\nOK solo\nOK overlap\nOK blackout\nOK limit\nOK gaps\nOK residual\nOK probe\nOK export\n",
+    "error": null
+  }
+}
