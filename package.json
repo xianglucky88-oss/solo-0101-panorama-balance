@@ -1,1 +1,1 @@
-{"private":true,"type":"module","engines":{"node":">=22"},"scripts":{"build":"node tools/build.js","start":"node server/start.js","check":"node tools/workflow.js"}}
+{"private":true,"type":"module","engines":{"node":">=22"},"scripts":{"build":"node tools/build.js","start":"node server/start.js","check":"node tools/workflow.js","check:rescue":"node tools/rescue-check.js","rescue":"node tools/rescue.js","rescue:example":"node tools/rescue-example.js"}}

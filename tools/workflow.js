@@ -5,6 +5,7 @@ import {calibrate} from '../domain/engine.js';
 import {inspect} from '../domain/inspect.js';
 import {encodeBmp} from '../domain/bitmap.js';
 import {view} from '../domain/view.js';
+import {runRescueChecks} from './rescue-check.js';
 const asset=demo(), out=calibrate(asset);
 const checks={
   load(){assert.throws(()=>calibrate({...asset,rgb:[1]}),/长度/);assert.equal(out.panels.length,2);},
@@ -16,7 +17,8 @@ const checks={
   gaps(){const one=calibrate({...asset,projectors:asset.projectors.slice(0,1)});assert.ok(one.error.missing>0);assert.equal(inspect(one,126,10).lights.length,0);},
   residual(){assert.ok(out.error.rms>0&&out.error.rms<.12);assert.equal(view(out,'coverage').rgba.length,asset.width*asset.height*4);},
   probe(){assert.throws(()=>inspect(out,-1,2));assert.equal(inspect(out,1,2).target.length,3);},
-  export(){const b=encodeBmp(out.panels[0]);assert.deepEqual([...b.slice(0,2)],[66,77]);assert.equal(new DataView(b.buffer).getInt32(18,true),out.panels[0].width);}
+  export(){const b=encodeBmp(out.panels[0]);assert.deepEqual([...b.slice(0,2)],[66,77]);assert.equal(new DataView(b.buffer).getInt32(18,true),out.panels[0].width);},
+  rescue(){runRescueChecks();}
 };
 
 const selected=process.argv[2];

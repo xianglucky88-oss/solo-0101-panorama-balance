@@ -28,3 +28,15 @@ Docker 构建需要本地已有 `node:22-bookworm` 镜像或能从镜像仓库�
 `version` 为 1。`width`、`height` 与交错 `rgb` 数组定义目标幕面。每台 `projectors` 设备提供 ID、像素尺寸、二维仿射 `transform`，以及 `feather`、`black`、`range`、`gamma`。
 
 业务规则与可重跑的样例检查见 [PROJECT_SPEC.md](PROJECT_SPEC.md)。
+
+## 备机救援与旁测签收
+
+新增 `domain/rescue/` 规则引擎与 `tools/rescue.js` CLI，覆盖工单最优备机开机/共享烧码规划、无方案约束核心、实交 BMP 放行审计、同步旁测区间相容、必开/必关/不可分辨分类，以及签收/暂缓/拒验判定。完整工单格式和算法说明见 [RESCUE.md](RESCUE.md)。
+
+```sh
+npm run check:rescue
+npm run rescue:example
+node tools/rescue.js analyze examples/rescue/ticket.json --out examples/rescue/out --strict
+```
+
+`npm run check` 也会执行新增的 `rescue` 自检。

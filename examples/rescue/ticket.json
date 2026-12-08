@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "title": "合成示例：避扰与救援区逐通道限差",
+  "width": 16,
+  "height": 8,
+  "comparisonSpace": "linear-255",
+  "normal": {
+    "path": "normal.bmp"
+  },
+  "reference": {
+    "path": "reference.bmp"
+  },
+  "failedMachines": [
+    "ORIG-F"
+  ],
+  "originalMachines": [
+    {
+      "id": "ORIG-A",
+      "name": "仍亮原机",
+      "state": "on",
+      "bmp": "orig-a.bmp",
+      "width": 16,
+      "height": 8,
+      "transform": [
+        16,
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      "black": 0,
+      "range": 1,
+      "gamma": 1
+    },
+    {
+      "id": "ORIG-F",
+      "name": "故障原机",
+      "state": "off",
+      "transform": [
+        16,
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      "black": 0.02,
+      "range": 0.8,
+      "gamma": 2.2
+    }
+  ],
+  "backupMachines": [
+    {
+      "id": "BAK-A",
+      "name": "主救援备机",
+      "bmp": "bak-a.bmp",
+      "width": 8,
+      "height": 4,
+      "transform": [
+        16,
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      "black": 0.002,
+      "range": 1,
+      "gamma": 1,
+      "permissions": {
+        "channels": [
+          0
+        ],
+        "codes": [
+          0,
+          40,
+          80,
+          120,
+          160,
+          200,
+          255
+        ],
+        "devicePixels": [
+          {
+            "x": 4,
+            "y": 0
+          },
+          {
+            "x": 5,
+            "y": 0
+          },
+          {
+            "x": 6,
+            "y": 0
+          },
+          {
+            "x": 7,
+            "y": 0
+          },
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 5,
+            "y": 1
+          },
+          {
+            "x": 6,
+            "y": 1
+          },
+          {
+            "x": 7,
+            "y": 1
+          },
+          {
+            "x": 4,
+            "y": 2
+          },
+          {
+            "x": 5,
+            "y": 2
+          },
+          {
+            "x": 6,
+            "y": 2
+          },
+          {
+            "x": 7,
+            "y": 2
+          },
+          {
+            "x": 4,
+            "y": 3
+          },
+          {
+            "x": 5,
+            "y": 3
+          },
+          {
+            "x": 6,
+            "y": 3
+          },
+          {
+            "x": 7,
+            "y": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "BAK-B",
+      "name": "未被旁测分辨的备机",
+      "bmp": "bak-b.bmp",
+      "width": 8,
+      "height": 4,
+      "transform": [
+        16,
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      "black": 0.001,
+      "range": 1,
+      "gamma": 1
+    }
+  ],
+  "zones": {
+    "avoid": [
+      {
+        "id": "AVOID-LEFT",
+        "name": "左侧避扰区",
+        "region": [
+          0,
+          0,
+          8,
+          8
+        ],
+        "channels": [
+          0,
+          1,
+          2
+        ],
+        "tolerance": [
+          2,
+          2,
+          2
+        ],
+        "target": "normal"
+      }
+    ],
+    "rescue": [
+      {
+        "id": "RESCUE-RIGHT",
+        "name": "右侧救援区",
+        "region": [
+          8,
+          0,
+          8,
+          8
+        ],
+        "channels": [
+          0,
+          1,
+          2
+        ],
+        "tolerance": [
+          2,
+          2,
+          2
+        ],
+        "target": "reference"
+      }
+    ]
+  },
+  "measurementPrecision": 3,
+  "measurements": [
+    {
+      "id": "SIDE-AVOID-1",
+      "point": [
+        2,
+        2
+      ],
+      "channel": 0,
+      "low": 19,
+      "high": 22
+    },
+    {
+      "id": "SIDE-RESCUE-1",
+      "point": [
+        10,
+        2
+      ],
+      "channel": 0,
+      "low": 199,
+      "high": 202
+    }
+  ]
+}
