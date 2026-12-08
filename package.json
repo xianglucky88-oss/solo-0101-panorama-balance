@@ -1,1 +1,1 @@
-{"private":true,"type":"module","engines":{"node":">=22"},"scripts":{"build":"node tools/build.js","start":"node server/start.js","check":"node tools/workflow.js"}}
+{"private":true,"type":"module","engines":{"node":">=22"},"scripts":{"build":"node tools/build.js","start":"node server/start.js","check":"node tools/workflow.js","check:fold":"node tools/fold-check.js","check:all":"node tools/workflow.js && node tools/fold-check.js","fold:solve":"node tools/fold-solve.js"}}

@@ -1,6 +1,6 @@
 <!doctype html>
  <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>拼幕校光</title><link rel="stylesheet" href="/style.css"></head>
- <body><header><h1>拼幕校光</h1><p>在标准幕面上查看设备覆盖、重叠亮度和无法还原的像素。</p></header>
+ <body><header><h1>拼幕校光</h1><p>在标准幕面上查看设备覆盖、重叠亮度和无法还原的像素。<a href="/fold.html">折幕选装记录</a></p></header>
  <main>
 <div class="layout"><section><h2>合成幕面</h2><canvas id="screen" aria-label="点击幕面查看光量证据"></canvas><div class="controls"><label>画面 <select id="mode"><option value="composite">合成</option><option value="target">目标</option><option value="error">误差</option><option value="coverage">覆盖</option></select></label></div></section><section class="surface"><h2>幕面取样</h2><p id="probe"></p><div id="lights" class="data"></div><div id="downloads"></div></section></div><p id="summary"></p><details><summary>JSON 素材</summary><div class="controls"><button id="sample">载入示例</button><label>导入文件 <input id="upload" type="file" accept=".json,application/json"></label></div><label for="source">素材内容</label><textarea id="source" spellcheck="false" rows="6"></textarea><button id="apply">重新校光</button></details><p id="status" role="status"></p></main>
  <script type="module" src="/ui/start.js"></script></body></html>

@@ -213,6 +213,53 @@
       "consumers": [
         "domain/engine.js"
       ]
+    },
+    {
+      "id": "fold-geometry",
+      "paths": [
+        "domain/fold/geometry.js"
+      ],
+      "responsibility": "提供四角单应、镜像透视、半开整数边界与折线共线判定。",
+      "consumers": [
+        "domain/fold/selection.js",
+        "domain/fold/raster.js",
+        "tools/fold-check.js"
+      ]
+    },
+    {
+      "id": "fold-selection",
+      "paths": [
+        "domain/fold/selection.js"
+      ],
+      "responsibility": "提供折幕记录归一化、覆盖/争用/折线一致性评估、代价优化与同分序列裁决。",
+      "consumers": [
+        "ui/fold-start.js",
+        "tools/fold-check.js",
+        "tools/fold-solve.js"
+      ]
+    },
+    {
+      "id": "fold-raster",
+      "paths": [
+        "domain/fold/raster.js"
+      ],
+      "responsibility": "按设备像素中心归片生成位图、点测读数和 BMP 交付。",
+      "consumers": [
+        "ui/fold-start.js",
+        "tools/fold-check.js",
+        "tools/fold-solve.js"
+      ]
+    },
+    {
+      "id": "fold-proofs",
+      "paths": [
+        "domain/fold/proofs.js"
+      ],
+      "responsibility": "提供镜像校样四份右片与双机左右格验收样例。",
+      "consumers": [
+        "ui/fold-start.js",
+        "tools/fold-check.js"
+      ]
     }
   ],
   "workflows": [
@@ -391,6 +438,25 @@
       "success": "BMP 签名和设备宽度与生成的栅格相符。",
       "failure": "运行该样例命令时，上述结果无法成立并触发断言失败。",
       "verification": "npm run check -- export"
+    },
+    {
+      "id": "fold-selection",
+      "name": "折幕选装记录",
+      "entry": "domain/fold/selection.js 与 tools/fold-check.js",
+      "module_ids": [
+        "fold-geometry",
+        "fold-selection",
+        "fold-raster",
+        "fold-proofs"
+      ],
+      "steps": [
+        "载入镜像校样和双机左右格记录",
+        "枚举所选记录组合并校验透视、覆盖、折线与像素中心争用",
+        "断言代价、同分序列、无解分类和跨折亮条 BMP"
+      ],
+      "success": "双机初始选甲右、撤甲右选乙右、同费选甲左乙右；镜像第四份全达标，去掉远端要求后第三份可签。",
+      "failure": "运行 npm run check:fold 时任一验收断言失败。",
+      "verification": "npm run check:fold"
     }
   ],
   "complexity": {
@@ -474,6 +540,14 @@
           "export"
         ],
         "description": "BMP 签名和设备宽度与生成的栅格相符。"
+      },
+      {
+        "id": "fold-selection",
+        "name": "折幕选装与折线争用裁决",
+        "workflow_ids": [
+          "fold-selection"
+        ],
+        "description": "在有限可逆透视候选中最小化复测代价，按设备、幕片顺序处理同分，并诊断单机不合格、全局照不齐和像素中心争用。"
       }
     ]
   }

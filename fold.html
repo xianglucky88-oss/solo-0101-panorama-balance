@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+ <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>折幕选装记录 · 拼幕校光</title>
+  <link rel="stylesheet" href="/style.css">
+  <style>
+   .fold-canvas { image-rendering: pixelated; border: 1px solid #334; background: #111; cursor: crosshair; }
+   .fold-bitmap { margin: 8px 0 16px; }
+   .fold-bitmap h3 { margin: 4px 0; }
+   .fold-tools { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+   #diagnostics { white-space: pre-wrap; max-height: 280px; overflow: auto; }
+   .probe-line { font-variant-numeric: tabular-nums; }
+  </style>
+ </head>
+ <body>
+  <header>
+   <h1>折幕选装记录</h1>
+   <p>两片直边折幕的四角透视备选、复测代价、折线同投影、像素中心争用与 BMP 交付。<a href="/index.html">返回平幕校光</a></p>
+  </header>
+  <main>
+   <div class="layout">
+    <section>
+     <h2>所签设备位图预览</h2>
+     <div class="controls">
+      <button id="sample-mirror" type="button">载入镜像校样（四份右片）</button>
+      <button id="sample-relaxed" type="button">镜像校样（去掉远端要求）</button>
+      <button id="sample-two" type="button">载入双机左右格验收</button>
+      <button id="apply" type="button">应用 JSON 并选装</button>
+     </div>
+     <label for="source">折幕选装素材 JSON</label>
+     <textarea id="source" spellcheck="false" rows="10"></textarea>
+     <p id="status" role="status"></p>
+     <div id="previews"></div>
+     <p id="probe" class="probe-line">点击位图像素中心进行点测。</p>
+     <pre id="diagnostics"></pre>
+    </section>
+    <section class="surface">
+     <h2>选装结论与下载</h2>
+     <div id="summary" class="data"></div>
+     <div id="downloads"></div>
+     <h2>规则要点</h2>
+     <ul>
+      <li>每份记录含四个四角对应和非负整数复测代价；透视须有限可逆，允许镜像与超出画幅。</li>
+      <li>同一设备的双片记录必须在整条实体折线上同投影。</li>
+      <li>幕格中心投在画幅内并落入对应像素才有地址；整数边界归从该处开始的格。</li>
+      <li>非折线设备像素中心争用判失败；折线上的中心归登记靠前幕片。</li>
+      <li>预览、点测和 BMP 均使用选中的所签对应；位图按设备像素中心归片取图。</li>
+     </ul>
+    </section>
+   </div>
+  </main>
+  <script type="module" src="/ui/fold-start.js"></script>
+ </body>
+</html>
