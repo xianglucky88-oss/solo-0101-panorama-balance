@@ -1,0 +1,37 @@
+{
+  "verdict": "rejected",
+  "signed": false,
+  "rejected": true,
+  "firstAnomaly": {
+    "device": "右机",
+    "timeMs": 1473,
+    "code": "command-time-mismatch",
+    "reason": "设备 右机 图 walkB 实收于 1473ms，下载指令时刻为 1470ms（指令错时）"
+  },
+  "anomalies": [
+    {
+      "code": "command-time-mismatch",
+      "priority": 1,
+      "device": "右机",
+      "timeMs": 1473,
+      "sortTime": 1473,
+      "deviceRank": 1,
+      "reason": "设备 右机 图 walkB 实收于 1473ms，下载指令时刻为 1470ms（指令错时）",
+      "image": "walkB",
+      "expectedTimeMs": 1470,
+      "source": "readback"
+    },
+    {
+      "code": "wrong-time",
+      "priority": 1,
+      "device": "右机",
+      "timeMs": 1473,
+      "sortTime": 1473,
+      "deviceRank": 1,
+      "reason": "设备 右机 实收时刻 1473 错时：不在周期 [0,3200) 或不符合整数毫秒刷新许可",
+      "source": "readback"
+    }
+  ],
+  "missingReceipts": [],
+  "summary": "拒验：最早异常为设备 右机 在 1473ms（command-time-mismatch）：设备 右机 图 walkB 实收于 1473ms，下载指令时刻为 1470ms（指令错时）"
+}

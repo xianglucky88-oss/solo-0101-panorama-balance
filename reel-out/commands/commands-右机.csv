@@ -1,0 +1,4 @@
+seq,device,tickMs,timeMs,image
+1,右机,800,670,walkA
+2,右机,1600,1470,walkB
+3,右机,2400,2270,init

@@ -1,0 +1,266 @@
+{
+  "verdict": "signed",
+  "signed": true,
+  "rejected": false,
+  "anomalies": [],
+  "missingReceipts": [],
+  "actuals": {
+    "solo": {
+      "ok": true,
+      "violations": []
+    },
+    "closure": {
+      "closed": true,
+      "codeClosed": true,
+      "lightClosed": true,
+      "perDevice": [
+        {
+          "deviceId": "左机",
+          "initialCode": "init",
+          "finalCode": "init",
+          "codeClosed": true,
+          "maxLightDiff": 0,
+          "maxLightDiffAtPixel": -1,
+          "lightClosed": true,
+          "validPixelCount": 5760,
+          "closed": true,
+          "reasons": []
+        },
+        {
+          "deviceId": "右机",
+          "initialCode": "init",
+          "finalCode": "init",
+          "codeClosed": true,
+          "maxLightDiff": 0,
+          "maxLightDiffAtPixel": -1,
+          "lightClosed": true,
+          "validPixelCount": 5724,
+          "closed": true,
+          "reasons": []
+        }
+      ]
+    },
+    "exposure": [
+      {
+        "probeId": "solo-L-1",
+        "coverage": 1,
+        "channels": [
+          {
+            "channel": 0,
+            "exposureLightMs": 80.9296299937795,
+            "meanLight": 0.025290509373056092,
+            "targetExposureLightMs": 85.9616026453198
+          },
+          {
+            "channel": 1,
+            "exposureLightMs": 327.168011918857,
+            "meanLight": 0.10224000372464281,
+            "targetExposureLightMs": 337.0031929326648
+          },
+          {
+            "channel": 2,
+            "exposureLightMs": 1822.00421179574,
+            "meanLight": 0.5693763161861688,
+            "targetExposureLightMs": 1827.9037943994063
+          }
+        ]
+      },
+      {
+        "probeId": "solo-L-2",
+        "coverage": 1,
+        "channels": [
+          {
+            "channel": 0,
+            "exposureLightMs": 241.98255012147393,
+            "meanLight": 0.0756195469129606,
+            "targetExposureLightMs": 265.75426715849653
+          },
+          {
+            "channel": 1,
+            "exposureLightMs": 1496.0751110151143,
+            "meanLight": 0.46752347219222323,
+            "targetExposureLightMs": 1575.7781359130295
+          },
+          {
+            "channel": 2,
+            "exposureLightMs": 353.92636421763666,
+            "meanLight": 0.11060198881801146,
+            "targetExposureLightMs": 393.0686643539094
+          }
+        ]
+      },
+      {
+        "probeId": "solo-R-1",
+        "coverage": 1,
+        "channels": [
+          {
+            "channel": 0,
+            "exposureLightMs": 949.8602080045194,
+            "meanLight": 0.29683131500141235,
+            "targetExposureLightMs": 950.674448668904
+          },
+          {
+            "channel": 1,
+            "exposureLightMs": 729.5034370035926,
+            "meanLight": 0.22796982406362268,
+            "targetExposureLightMs": 729.1912276510805
+          },
+          {
+            "channel": 2,
+            "exposureLightMs": 2117.580513337783,
+            "meanLight": 0.6617439104180572,
+            "targetExposureLightMs": 2116.223107400772
+          }
+        ]
+      },
+      {
+        "probeId": "solo-R-2",
+        "coverage": 1,
+        "channels": [
+          {
+            "channel": 0,
+            "exposureLightMs": 1098.2430554000616,
+            "meanLight": 0.3432009548125193,
+            "targetExposureLightMs": 1102.121640218663
+          },
+          {
+            "channel": 1,
+            "exposureLightMs": 1214.3610561445585,
+            "meanLight": 0.3794878300451745,
+            "targetExposureLightMs": 1213.6015984411567
+          },
+          {
+            "channel": 2,
+            "exposureLightMs": 2258.466755473817,
+            "meanLight": 0.7057708610855679,
+            "targetExposureLightMs": 2262.2986081728404
+          }
+        ]
+      },
+      {
+        "probeId": "lap-1",
+        "coverage": 2,
+        "channels": [
+          {
+            "channel": 0,
+            "exposureLightMs": 308.5012534461497,
+            "meanLight": 0.09640664170192177,
+            "targetExposureLightMs": 312.83508911378283
+          },
+          {
+            "channel": 1,
+            "exposureLightMs": 766.87437433813,
+            "meanLight": 0.23964824198066562,
+            "targetExposureLightMs": 769.9069850061827
+          },
+          {
+            "channel": 2,
+            "exposureLightMs": 321.9302320734867,
+            "meanLight": 0.1006031975229646,
+            "targetExposureLightMs": 328.21827021825976
+          }
+        ]
+      },
+      {
+        "probeId": "lap-2",
+        "coverage": 2,
+        "channels": [
+          {
+            "channel": 0,
+            "exposureLightMs": 137.6,
+            "meanLight": 0.043,
+            "targetExposureLightMs": 90.85622205001529
+          },
+          {
+            "channel": 1,
+            "exposureLightMs": 289.84565980155196,
+            "meanLight": 0.09057676868798499,
+            "targetExposureLightMs": 285.0349856033538
+          },
+          {
+            "channel": 2,
+            "exposureLightMs": 1395.8019184202774,
+            "meanLight": 0.4361880995063367,
+            "targetExposureLightMs": 1378.5008372638135
+          }
+        ]
+      },
+      {
+        "probeId": "lap-3",
+        "coverage": 2,
+        "channels": [
+          {
+            "channel": 0,
+            "exposureLightMs": 488.74063215279506,
+            "meanLight": 0.15273144754774845,
+            "targetExposureLightMs": 480.7959596087686
+          },
+          {
+            "channel": 1,
+            "exposureLightMs": 1244.1564009296835,
+            "meanLight": 0.3887988752905261,
+            "targetExposureLightMs": 1229.9662486419936
+          },
+          {
+            "channel": 2,
+            "exposureLightMs": 623.856689092041,
+            "meanLight": 0.19495521534126284,
+            "targetExposureLightMs": 613.4604492677958
+          }
+        ]
+      }
+    ],
+    "cameraFixed": {
+      "metric": 0.0169689607934659,
+      "worst": {
+        "windowId": "CAM-A",
+        "startMs": 650,
+        "lengthMs": 1050,
+        "probeId": "lap-2",
+        "channel": 0,
+        "absDiff": 0.0169689607934659
+      }
+    },
+    "cameraOptimal": {
+      "metric": 0.009895233429114917,
+      "best": {
+        "startMs": 0,
+        "lengthMs": 250,
+        "endMs": 250
+      },
+      "worst": {
+        "probeId": "lap-2",
+        "channel": 0,
+        "absDiff": 0.009895233429114917
+      }
+    },
+    "effectiveTimeline": {
+      "左机": [
+        {
+          "timeMs": 710,
+          "image": "walkA"
+        },
+        {
+          "timeMs": 2310,
+          "image": "init"
+        }
+      ],
+      "右机": [
+        {
+          "timeMs": 670,
+          "image": "walkA"
+        },
+        {
+          "timeMs": 1470,
+          "image": "walkB"
+        },
+        {
+          "timeMs": 2270,
+          "image": "init"
+        }
+      ]
+    }
+  },
+  "summary": "签单：双光机循环走片校样·样例工单 首圈单照逐通道误差守限，两机码与光均回到初态；相机最优窗口最大平均差 0.009895",
+  "reasons": []
+}

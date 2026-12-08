@@ -1,0 +1,47 @@
+{
+  "verdict": "rejected",
+  "signed": false,
+  "rejected": true,
+  "firstAnomaly": {
+    "device": "左机",
+    "timeMs": 2310,
+    "code": "image-not-on-ticket",
+    "reason": "设备 左机 在 2310ms 实收换成图 walkB，超出本机该刻图单；该图只获准在别的时刻 1600ms 刻使用"
+  },
+  "anomalies": [
+    {
+      "code": "image-not-on-ticket",
+      "priority": 2,
+      "device": "左机",
+      "timeMs": 2310,
+      "sortTime": 2310,
+      "deviceRank": 0,
+      "reason": "设备 左机 在 2310ms 实收换成图 walkB，超出本机该刻图单；该图只获准在别的时刻 1600ms 刻使用",
+      "image": "walkB",
+      "licensedTimesMs": [
+        1600
+      ],
+      "source": "readback"
+    },
+    {
+      "code": "uncommanded-record",
+      "priority": 2,
+      "device": "左机",
+      "timeMs": 2310,
+      "sortTime": 2310,
+      "deviceRank": 0,
+      "reason": "设备 左机 实收第 5 条 图 walkB 在下载指令中无对应条目",
+      "image": "walkB",
+      "source": "readback"
+    }
+  ],
+  "missingReceipts": [
+    {
+      "device": "左机",
+      "timeMs": 2310,
+      "image": "init",
+      "note": "漏收/漏指令：设备延续上次目标码，实际光继续演进"
+    }
+  ],
+  "summary": "拒验：最早异常为设备 左机 在 2310ms（image-not-on-ticket）：设备 左机 在 2310ms 实收换成图 walkB，超出本机该刻图单；该图只获准在别的时刻 1600ms 刻使用"
+}

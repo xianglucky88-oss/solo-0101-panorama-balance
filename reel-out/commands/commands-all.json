@@ -1,0 +1,37 @@
+{
+  "kind": "reel-commands",
+  "version": 1,
+  "periodMs": 3200,
+  "commands": [
+    {
+      "device": "右机",
+      "timeMs": 670,
+      "image": "walkA",
+      "tickMs": 800
+    },
+    {
+      "device": "左机",
+      "timeMs": 710,
+      "image": "walkA",
+      "tickMs": 800
+    },
+    {
+      "device": "右机",
+      "timeMs": 1470,
+      "image": "walkB",
+      "tickMs": 1600
+    },
+    {
+      "device": "右机",
+      "timeMs": 2270,
+      "image": "init",
+      "tickMs": 2400
+    },
+    {
+      "device": "左机",
+      "timeMs": 2310,
+      "image": "init",
+      "tickMs": 2400
+    }
+  ]
+}

@@ -1,1 +1,1 @@
-{"private":true,"type":"module","engines":{"node":">=22"},"scripts":{"build":"node tools/build.js","start":"node server/start.js","check":"node tools/workflow.js"}}
+{"private":true,"type":"module","engines":{"node":">=22"},"scripts":{"build":"node tools/build.js","start":"node server/start.js","check":"node tools/workflow.js","test":"node tools/reel-check.js","reelcheck":"node tools/reel-check.js","reeldemo":"node tools/reel.js demo","reel":"node tools/reel.js"}}

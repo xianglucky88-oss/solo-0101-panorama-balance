@@ -1,0 +1,3 @@
+seq,device,tickMs,timeMs,image
+1,左机,800,710,walkA
+2,左机,2400,2310,init

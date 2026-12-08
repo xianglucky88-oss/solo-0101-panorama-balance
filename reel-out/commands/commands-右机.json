@@ -1,0 +1,37 @@
+{
+  "kind": "reel-device-commands",
+  "version": 1,
+  "workorder": "双光机循环走片校样·样例工单",
+  "device": "右机",
+  "periodMs": 3200,
+  "maxCommands": 8,
+  "transitionMs": 260,
+  "refresh": {
+    "granularityMs": 10,
+    "allowedTimesMs": null,
+    "minGapMs": 100
+  },
+  "commands": [
+    {
+      "seq": 1,
+      "device": "右机",
+      "tickMs": 800,
+      "timeMs": 670,
+      "image": "walkA"
+    },
+    {
+      "seq": 2,
+      "device": "右机",
+      "tickMs": 1600,
+      "timeMs": 1470,
+      "image": "walkB"
+    },
+    {
+      "seq": 3,
+      "device": "右机",
+      "tickMs": 2400,
+      "timeMs": 2270,
+      "image": "init"
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "verdict": "not-signed",
+  "signed": false,
+  "rejected": false,
+  "anomalies": [],
+  "missingReceipts": [
+    {
+      "device": "右机",
+      "timeMs": 2270,
+      "image": "init",
+      "note": "漏收/漏指令：设备延续上次目标码，实际光继续演进"
+    }
+  ],
+  "actuals": {
+    "solo": {
+      "ok": false,
+      "violations": [
+        {
+          "probeId": "solo-R-2",
+          "deviceId": "右机",
+          "channel": 2,
+          "earliestMs": 2400,
+          "intervalMs": [
+            2400,
+            3200
+          ],
+          "error": 0.170734,
+          "limit": 0.12,
+          "reason": "单照点 solo-R-2（右机）通道 B 在 2400ms 实际与目标线性光差 0.1707 超过限 0.12"
+        }
+      ]
+    },
+    "closure": {
+      "closed": false,
+      "codeClosed": false,
+      "lightClosed": false,
+      "perDevice": [
+        {
+          "deviceId": "左机",
+          "initialCode": "init",
+          "finalCode": "init",
+          "codeClosed": true,
+          "maxLightDiff": 0,
+          "maxLightDiffAtPixel": -1,
+          "lightClosed": true,
+          "validPixelCount": 5760,
+          "closed": true,
+          "reasons": []
+        },
+        {
+          "deviceId": "右机",
+          "initialCode": "init",
+          "finalCode": "walkB",
+          "codeClosed": false,
+          "maxLightDiff": 0.17972211549051897,
+          "maxLightDiffAtPixel": 4925,
+          "lightClosed": false,
+          "validPixelCount": 5724,
+          "closed": false,
+          "reasons": [
+            "圈末码 walkB 未回到初始码 init",
+            "圈末光未回初态，最大差 1.797e-1（像素 4925）"
+          ]
+        }
+      ]
+    },
+    "exposure": [
+      {
+        "probeId": "solo-L-1",
+        "coverage": 1,
+        "channels": [
+          {
+            "channel": 0,
+            "exposureLightMs": 80.9296299937795,
+            "meanLight": 0.025290509373056092,
+            "targetExposureLightMs": 85.9616026453198
+          },
+          {
+            "channel": 1,
+            "exposureLightMs": 327.168011918857,
+            "meanLight": 0.10224000372464281,
+            "targetExposureLightMs": 337.0031929326648
+          },
+          {
+            "channel": 2,
+            "exposureLightMs": 1822.00421179574,
+            "meanLight": 0.5693763161861688,
+            "targetExposureLightMs": 1827.9037943994063
+          }
+        ]
+      },
+      {
+        "probeId": "solo-L-2",
+        "coverage": 1,
+        "channels": [
+          {
+            "channel": 0,
+            "exposureLightMs": 241.98255012147393,
+            "meanLight": 0.0756195469129606,
+            "targetExposureLightMs": 265.75426715849653
+          },
+          {
+            "channel": 1,
+            "exposureLightMs": 1496.0751110151143,
+            "meanLight": 0.46752347219222323,
+            "targetExposureLightMs": 1575.7781359130295
+          },
+          {
+            "channel": 2,
+            "exposureLightMs": 353.92636421763666,
+            "meanLight": 0.11060198881801146,
+            "targetExposureLightMs": 393.0686643539094
+          }
+        ]
+      },
+      {
+        "probeId": "solo-R-1",
+        "coverage": 1,
+        "channels": [
+          {
+            "channel": 0,
+            "exposureLightMs": 917.7351225247775,
+            "meanLight": 0.28679222578899294,
+            "targetExposureLightMs": 950.674448668904
+          },
+          {
+            "channel": 1,
+            "exposureLightMs": 700.0789347904899,
+            "meanLight": 0.21877466712202812,
+            "targetExposureLightMs": 729.1912276510805
+          },
+          {
+            "channel": 2,
+            "exposureLightMs": 2059.617018384437,
+            "meanLight": 0.6436303182451365,
+            "targetExposureLightMs": 2116.223107400772
+          }
+        ]
+      },
+      {
+        "probeId": "solo-R-2",
+        "coverage": 1,
+        "channels": [
+          {
+            "channel": 0,
+            "exposureLightMs": 1030.6298620936234,
+            "meanLight": 0.3220718319042573,
+            "targetExposureLightMs": 1102.121640218663
+          },
+          {
+            "channel": 1,
+            "exposureLightMs": 1125.6883871565701,
+            "meanLight": 0.3517776209864282,
+            "targetExposureLightMs": 1213.6015984411565
+          },
+          {
+            "channel": 2,
+            "exposureLightMs": 2123.0865937855683,
+            "meanLight": 0.6634645605579901,
+            "targetExposureLightMs": 2262.2986081728404
+          }
+        ]
+      },
+      {
+        "probeId": "lap-1",
+        "coverage": 2,
+        "channels": [
+          {
+            "channel": 0,
+            "exposureLightMs": 315.86125637826336,
+            "meanLight": 0.0987066426182073,
+            "targetExposureLightMs": 312.83508911378283
+          },
+          {
+            "channel": 1,
+            "exposureLightMs": 780.5604556946623,
+            "meanLight": 0.24392514240458196,
+            "targetExposureLightMs": 769.9069850061827
+          },
+          {
+            "channel": 2,
+            "exposureLightMs": 331.51495922078755,
+            "meanLight": 0.10359842475649611,
+            "targetExposureLightMs": 328.21827021825976
+          }
+        ]
+      },
+      {
+        "probeId": "lap-2",
+        "coverage": 2,
+        "channels": [
+          {
+            "channel": 0,
+            "exposureLightMs": 137.6,
+            "meanLight": 0.043,
+            "targetExposureLightMs": 90.85622205001528
+          },
+          {
+            "channel": 1,
+            "exposureLightMs": 288.57190456903925,
+            "meanLight": 0.09017872017782476,
+            "targetExposureLightMs": 285.0349856033538
+          },
+          {
+            "channel": 2,
+            "exposureLightMs": 1391.9767687500005,
+            "meanLight": 0.4349927402343752,
+            "targetExposureLightMs": 1378.5008372638133
+          }
+        ]
+      },
+      {
+        "probeId": "lap-3",
+        "coverage": 2,
+        "channels": [
+          {
+            "channel": 0,
+            "exposureLightMs": 491.29571890496436,
+            "meanLight": 0.15352991215780137,
+            "targetExposureLightMs": 480.7959596087686
+          },
+          {
+            "channel": 1,
+            "exposureLightMs": 1249.1539315493742,
+            "meanLight": 0.39036060360917946,
+            "targetExposureLightMs": 1229.9662486419938
+          },
+          {
+            "channel": 2,
+            "exposureLightMs": 628.4508936824591,
+            "meanLight": 0.19639090427576847,
+            "targetExposureLightMs": 613.4604492677958
+          }
+        ]
+      }
+    ],
+    "cameraFixed": {
+      "metric": 0.018437079304761236,
+      "worst": {
+        "windowId": "CAM-B",
+        "startMs": 2500,
+        "lengthMs": 900,
+        "probeId": "lap-1",
+        "channel": 1,
+        "absDiff": 0.018437079304761236
+      }
+    },
+    "cameraOptimal": {
+      "metric": 0.009895233429114917,
+      "best": {
+        "startMs": 0,
+        "lengthMs": 250,
+        "endMs": 250
+      },
+      "worst": {
+        "probeId": "lap-2",
+        "channel": 0,
+        "absDiff": 0.009895233429114917
+      }
+    },
+    "effectiveTimeline": {
+      "左机": [
+        {
+          "timeMs": 710,
+          "image": "walkA"
+        },
+        {
+          "timeMs": 2310,
+          "image": "init"
+        }
+      ],
+      "右机": [
+        {
+          "timeMs": 670,
+          "image": "walkA"
+        },
+        {
+          "timeMs": 1470,
+          "image": "walkB"
+        }
+      ]
+    }
+  },
+  "summary": "验讫不签：合法实收记录下仍有 3 项不闭合/越限",
+  "reasons": [
+    "单照点 solo-R-2（右机）通道 B 在 2400ms 实际与目标线性光差 0.1707 超过限 0.12",
+    "圈末码 walkB 未回到初始码 init",
+    "圈末光未回初态，最大差 1.797e-1（像素 4925）"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "verdict": "rejected",
+  "signed": false,
+  "rejected": true,
+  "firstAnomaly": {
+    "device": "左机",
+    "timeMs": 710,
+    "code": "duplicate",
+    "reason": "设备 左机 同机同刻 710ms 实收记录重复（实收第 6 条）"
+  },
+  "anomalies": [
+    {
+      "code": "duplicate",
+      "priority": 3,
+      "device": "左机",
+      "timeMs": 710,
+      "sortTime": 710,
+      "deviceRank": 0,
+      "reason": "设备 左机 同机同刻 710ms 实收记录重复（实收第 6 条）",
+      "source": "readback"
+    }
+  ],
+  "missingReceipts": [],
+  "summary": "拒验：最早异常为设备 左机 在 710ms（duplicate）：设备 左机 同机同刻 710ms 实收记录重复（实收第 6 条）"
+}

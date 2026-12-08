@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-12-08T06:34:28.159Z",
+  "outDir": "/workspace/reel-out",
+  "plan": {
+    "ok": true,
+    "branch": "closed",
+    "commands": 5,
+    "cameraMetric": 0.009895233429114917
+  },
+  "verdicts": {
+    "clean": "signed",
+    "faultDuplicate": "左机@710:duplicate",
+    "faultCrossTicket": "左机@2310:image-not-on-ticket",
+    "faultWrongTime": "右机@1473:command-time-mismatch",
+    "missingReceipt": "not-signed"
+  }
+}

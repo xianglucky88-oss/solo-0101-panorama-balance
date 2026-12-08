@@ -1,0 +1,279 @@
+{
+  "ok": true,
+  "outcome": "feasible",
+  "branch": "closed",
+  "commands": [
+    {
+      "device": "右机",
+      "timeMs": 670,
+      "image": "walkA",
+      "tickMs": 800
+    },
+    {
+      "device": "左机",
+      "timeMs": 710,
+      "image": "walkA",
+      "tickMs": 800
+    },
+    {
+      "device": "右机",
+      "timeMs": 1470,
+      "image": "walkB",
+      "tickMs": 1600
+    },
+    {
+      "device": "右机",
+      "timeMs": 2270,
+      "image": "init",
+      "tickMs": 2400
+    },
+    {
+      "device": "左机",
+      "timeMs": 2310,
+      "image": "init",
+      "tickMs": 2400
+    }
+  ],
+  "schedule": {
+    "左机": [
+      {
+        "timeMs": 710,
+        "image": "walkA",
+        "tickMs": 800
+      },
+      {
+        "timeMs": 2310,
+        "image": "init",
+        "tickMs": 2400
+      }
+    ],
+    "右机": [
+      {
+        "timeMs": 670,
+        "image": "walkA",
+        "tickMs": 800
+      },
+      {
+        "timeMs": 1470,
+        "image": "walkB",
+        "tickMs": 1600
+      },
+      {
+        "timeMs": 2270,
+        "image": "init",
+        "tickMs": 2400
+      }
+    ]
+  },
+  "commandCounts": {
+    "左机": 2,
+    "右机": 3
+  },
+  "tickCounts": [
+    {
+      "timeMs": 670,
+      "count": 1
+    },
+    {
+      "timeMs": 710,
+      "count": 1
+    },
+    {
+      "timeMs": 1470,
+      "count": 1
+    },
+    {
+      "timeMs": 2270,
+      "count": 1
+    },
+    {
+      "timeMs": 2310,
+      "count": 1
+    }
+  ],
+  "capOk": true,
+  "pairCount": 854,
+  "pairEvaluated": 854,
+  "solo": {
+    "ok": true,
+    "violations": []
+  },
+  "closure": {
+    "closed": true,
+    "codeClosed": true,
+    "lightClosed": true,
+    "perDevice": [
+      {
+        "deviceId": "左机",
+        "initialCode": "init",
+        "finalCode": "init",
+        "codeClosed": true,
+        "maxLightDiff": 0,
+        "maxLightDiffAtPixel": -1,
+        "lightClosed": true,
+        "validPixelCount": 5760,
+        "closed": true,
+        "reasons": []
+      },
+      {
+        "deviceId": "右机",
+        "initialCode": "init",
+        "finalCode": "init",
+        "codeClosed": true,
+        "maxLightDiff": 0,
+        "maxLightDiffAtPixel": -1,
+        "lightClosed": true,
+        "validPixelCount": 5724,
+        "closed": true,
+        "reasons": []
+      }
+    ]
+  },
+  "camera": {
+    "fixed": {
+      "metric": 0.0169689607934659,
+      "worst": {
+        "windowId": "CAM-A",
+        "startMs": 650,
+        "lengthMs": 1050,
+        "probeId": "lap-2",
+        "channel": 0,
+        "absDiff": 0.0169689607934659
+      },
+      "windows": [
+        {
+          "id": "CAM-A",
+          "startMs": 650,
+          "lengthMs": 1050
+        },
+        {
+          "id": "CAM-B",
+          "startMs": 2500,
+          "lengthMs": 900
+        }
+      ]
+    },
+    "optimal": {
+      "metric": 0.009895233429114917,
+      "best": {
+        "startMs": 0,
+        "lengthMs": 250,
+        "endMs": 250
+      },
+      "worst": {
+        "probeId": "lap-2",
+        "channel": 0,
+        "absDiff": 0.009895233429114917
+      },
+      "windowDetail": {
+        "id": "optimal",
+        "startMs": 0,
+        "lengthMs": 250,
+        "endMs": 250,
+        "probes": [
+          {
+            "probeId": "lap-1",
+            "channels": [
+              {
+                "channel": 0,
+                "actualMean": 0.0903729294941574,
+                "targetMean": 0.09084171118340767,
+                "diffMean": -0.0004687816892502639,
+                "absDiff": 0.0004687816892502639
+              },
+              {
+                "channel": 1,
+                "actualMean": 0.22829535111919425,
+                "targetMean": 0.22696587351009836,
+                "diffMean": 0.0013294776090958748,
+                "absDiff": 0.0013294776090958748
+              },
+              {
+                "channel": 2,
+                "actualMean": 0.0932290065076283,
+                "targetMean": 0.09305896284668747,
+                "diffMean": 0.00017004366094083422,
+                "absDiff": 0.00017004366094083422
+              }
+            ]
+          },
+          {
+            "probeId": "lap-2",
+            "channels": [
+              {
+                "channel": 0,
+                "actualMean": 0.043,
+                "targetMean": 0.033104766570885055,
+                "diffMean": 0.009895233429114945,
+                "absDiff": 0.009895233429114945
+              },
+              {
+                "channel": 1,
+                "actualMean": 0.0996515371865257,
+                "targetMean": 0.09989872824711389,
+                "diffMean": -0.00024719106058819306,
+                "absDiff": 0.00024719106058819306
+              },
+              {
+                "channel": 2,
+                "actualMean": 0.46202639461069145,
+                "targetMean": 0.462076999654407,
+                "diffMean": -0.00005060504371556363,
+                "absDiff": 0.00005060504371556363
+              }
+            ]
+          },
+          {
+            "probeId": "lap-3",
+            "channels": [
+              {
+                "channel": 0,
+                "actualMean": 0.14165289173522116,
+                "targetMean": 0.14126329114027164,
+                "diffMean": 0.0003896005949495418,
+                "absDiff": 0.0003896005949495418
+              },
+              {
+                "channel": 1,
+                "actualMean": 0.36603838835559227,
+                "targetMean": 0.36625259559883955,
+                "diffMean": -0.00021420724324730146,
+                "absDiff": 0.00021420724324730146
+              },
+              {
+                "channel": 2,
+                "actualMean": 0.17730297557023117,
+                "targetMean": 0.17788841598362917,
+                "diffMean": -0.0005854404133979756,
+                "absDiff": 0.0005854404133979756
+              }
+            ]
+          }
+        ]
+      },
+      "lapProbeIds": [
+        "lap-1",
+        "lap-2",
+        "lap-3"
+      ]
+    }
+  },
+  "analyses": [
+    {
+      "deviceId": "左机",
+      "branch": "closed",
+      "truncated": false,
+      "solutionCount": 61,
+      "alivePrefixCount": 86,
+      "diagnosis": null
+    },
+    {
+      "deviceId": "右机",
+      "branch": "closed",
+      "truncated": false,
+      "solutionCount": 14,
+      "alivePrefixCount": 14,
+      "diagnosis": null
+    }
+  ]
+}
